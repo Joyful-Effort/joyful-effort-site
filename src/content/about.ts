@@ -12,7 +12,7 @@ export interface TeamMember {
     name: string;
     role: string;
     /** One string per paragraph; shown in a fold-out "Read bio" panel so long bios never stretch the grid. */
-    bio: string | string[];
+    bio?: string | string[];
     photo?: ImageMetadata;
 }
 
@@ -55,18 +55,18 @@ export const about = {
         /**
          * One entry per person, shown in this order. `photo` is an import from src/assets/team/;
          * without one, the frame shows the person's initial.
-         * PLACEHOLDERS: bios marked "to come" are waiting on copy from the team.
+         * Add `bio` (one string per paragraph) once the copy arrives; until then no "Read bio" is shown.
          */
         members: [
-            { name: 'Lauren', role: 'Founder', bio: 'Bio to come.', photo: laurenPhoto },
-            { name: 'João', role: 'Lead engineer (Meta Provide)', bio: 'Bio to come.', photo: joaoPhoto },
-            { name: 'Paul', role: 'Operations', bio: 'Bio to come.', photo: paulPhoto },
-            { name: 'Maile', role: 'UX Strategy & Design', bio: 'Bio to come.', photo: mailePhoto },
-            { name: 'Mahyar', role: 'Engineer (Meta Provide)', bio: 'Bio to come.' },
-            { name: 'Matt', role: 'Strategic consultancy (Mindful Design)', bio: 'Bio to come.' },
-            { name: 'Rosie', role: 'Brand and communications (Mindful Design)', bio: 'Bio to come.' },
-            { name: 'Dion', role: 'Web design (Mindful Design)', bio: 'Bio to come.' },
-            { name: 'Robin', role: 'Project manager (Mindful Design)', bio: 'Bio to come.' },
+            { name: 'Lauren', role: 'Founder', photo: laurenPhoto },
+            { name: 'João', role: 'Lead engineer (Meta Provide)', photo: joaoPhoto },
+            { name: 'Paul', role: 'Operations', photo: paulPhoto },
+            { name: 'Maile', role: 'UX Strategy & Design', photo: mailePhoto },
+            { name: 'Mahyar', role: 'Engineer (Meta Provide)' },
+            { name: 'Matt', role: 'Strategic consultancy (Mindful Design)' },
+            { name: 'Rosie', role: 'Brand and communications (Mindful Design)' },
+            { name: 'Dion', role: 'Web design (Mindful Design)' },
+            { name: 'Robin', role: 'Project manager (Mindful Design)' },
         ] as TeamMember[],
     },
     centers: {

@@ -472,6 +472,13 @@ export const trustCenter = {
                     location:
                         'Google’s global network; transfer terms being confirmed with our lawyers',
                 },
+                {
+                    name: 'Ciberseguridad720',
+                    purpose: 'Independent security testing of Joyma, which we commission',
+                    information:
+                        'What they can see while testing Joyma’s sign-in, account and server security',
+                    location: 'Spain (EU)',
+                },
             ] satisfies TrustProvider[],
             separateHeading: 'Separate from our providers',
             separate: [
@@ -485,7 +492,7 @@ export const trustCenter = {
             id: 'joyful-effort',
             heading: 'Joyful Effort',
             intro: [
-                'These are the tools our team uses to run Joyful Effort: email, team conversations and everyday work. They aren’t part of Joyma and don’t hold Joyma’s records, but they can handle information people send us or that our team works with.',
+                'These are the companies and tools that help us run Joyful Effort: email, team conversations, everyday work, and strategy, design and marketing. They aren’t part of how Joyma runs and don’t hold Joyma’s records, but they can handle information people send us or that our team works with.',
             ],
             purposeColumn: 'What we use it for',
             items: [
@@ -508,6 +515,42 @@ export const trustCenter = {
                         'An AI assistant our team uses for writing, research and everyday work. Not used by Joyma itself',
                     information:
                         'Whatever our team includes when using it, such as emails and documents. Under our plan, Anthropic doesn’t use this to train its models',
+                    location: 'United States',
+                },
+                {
+                    name: 'Mindful Design',
+                    purpose:
+                        'Helps us with strategy, design and marketing, including our newsletters, under an agreement that covers handling personal information',
+                    information:
+                        'Contact details on our newsletter and marketing lists; our shared files and team conversations; test accounts on Joyma’s test copy',
+                    location: 'Global (an international agency with freelancers around the world)',
+                },
+                {
+                    name: 'Xero',
+                    purpose: 'Our accounting software. Not used by Joyma itself',
+                    information:
+                        'Our financial records, including contact and payment details for the people and organizations we pay or invoice',
+                    location: 'United States',
+                },
+                {
+                    name: 'J&O Law',
+                    purpose: 'Our lawyers, who advise on our legal documents',
+                    information: 'Legal documents and the emails we send them',
+                    location: 'United States',
+                },
+                {
+                    name: 'FoundersIQ',
+                    purpose: 'Our accounting advisers, on a consultancy basis',
+                    information:
+                        'Our financial records and transactions in Xero, which include the names of people and organizations we pay',
+                    location: 'United States',
+                },
+                {
+                    name: 'Independent UX consultant',
+                    purpose:
+                        'Helps us design how centers use Joyma, especially the admin experience',
+                    information:
+                        'Our shared files and team conversations; test accounts on Joyma’s test copy',
                     location: 'United States',
                 },
             ] satisfies TrustProvider[],

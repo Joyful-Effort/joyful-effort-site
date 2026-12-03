@@ -507,7 +507,7 @@ export const trustCenter = {
                     purpose:
                         'An AI assistant our team uses for writing, research and everyday work. Not used by Joyma itself',
                     information:
-                        'Whatever our team includes when using it, such as emails and documents',
+                        'Whatever our team includes when using it, such as emails and documents. Under our plan, Anthropic doesn’t use this to train its models',
                     location: 'United States',
                 },
             ] satisfies TrustProvider[],

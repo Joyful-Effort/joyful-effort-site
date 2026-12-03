@@ -43,10 +43,21 @@ export const primaryNavigation: SiteLink[] = [
     { label: 'Get Involved', href: routes.getInvolved },
 ];
 
-export const primaryButton: SiteLink = {
-    label: 'Inquire for your center',
+/**
+ * The site's one main action for centers. Every link to the center inquiry form uses this label,
+ * and it is the only link drawn as a coral button (see `isPrimaryAction`).
+ */
+export const centerInquiryLink: SiteLink = {
+    label: 'Inquire about Joyma',
     href: routes.centerInquiry,
 };
+
+/** True for the main action, which gets the coral button; every other link is a text link. */
+export function isPrimaryAction(href: string): boolean {
+    return href === centerInquiryLink.href;
+}
+
+export const primaryButton: SiteLink = centerInquiryLink;
 
 export const footer = {
     brandName: 'JOYFUL EFFORT',
@@ -70,7 +81,7 @@ export const footer = {
                 { label: 'Funding and costs', href: routes.fundingAndCosts },
                 { label: 'Roadmap and feedback', href: routes.roadmap },
                 { label: 'Frequently asked questions', href: routes.faq },
-                { label: 'Inquire about Joyma', href: routes.centerInquiry },
+                centerInquiryLink,
                 { label: 'Visit joyma.co', href: joymaSite },
             ],
         },

@@ -3,7 +3,7 @@
  * with the expanded FAQ from JE_Website_08_FAQ_Copy_v01 replacing the short
  * "Questions from centers" list (as the FAQ document instructs).
  */
-import { joymaSite, routes } from './site';
+import { centerInquiryLink, joymaSite, routes } from './site';
 
 export const projectJoyma = {
     hero: {
@@ -66,7 +66,7 @@ export const projectJoyma = {
         paragraphs: [
             'Tell us about your center, your program and the systems you use. This gives us a starting point for discussing how Joyma can fit your needs.',
         ],
-        links: [{ label: 'Inquire about Joyma', href: routes.centerInquiry }],
+        links: [centerInquiryLink],
     },
     costsLabel: 'Costs and center questions',
     costs: {
@@ -95,7 +95,7 @@ export const projectJoyma = {
                         answer: [
                             'Joyma is currently in the build and development phase, we’re due to launch in early 2027 and the software will be ready to use from day one.',
                         ],
-                        links: [{ label: 'Inquire about Joyma', href: routes.centerInquiry }],
+                        links: [centerInquiryLink],
                     },
                     {
                         question: 'What does Joyma cost and what is included?',
@@ -167,7 +167,7 @@ export const projectJoyma = {
         stillHaveAQuestion: {
             heading: 'Still have a question?',
             text: 'Tell us about your center and what you would like to understand. We’d be glad to hear from you.',
-            link: { label: 'Inquire about Joyma', href: routes.centerInquiry },
+            link: centerInquiryLink,
         },
     },
 };

@@ -2,7 +2,7 @@
  * Homepage copy — originally from JE_Website_01_Homepage_Copy_v01.
  * Paragraphs may contain inline <strong> markup from the source document.
  */
-import { joymaSite, routes } from './site';
+import { centerInquiryLink, joymaSite, routes } from './site';
 
 export const home = {
     hero: {
@@ -11,10 +11,7 @@ export const home = {
             'Joyful Effort works with Dharma centers to build technology that supports their work.',
             'Our first project, <strong>Joyma</strong>, brings center administration and the discovery of teachings into one platform. We’re developing it to make everyday tasks easier for center teams and help more people find the teachings and communities that support their practice.',
         ],
-        links: [
-            { label: 'Explore Joyma', href: routes.projectJoyma },
-            { label: 'Inquire about Joyma', href: routes.centerInquiry },
-        ],
+        links: [centerInquiryLink, { label: 'Explore Joyma', href: routes.projectJoyma }],
     },
     moreTime: {
         heading: 'More time for the work that matters',
@@ -57,10 +54,7 @@ export const home = {
             'Our approach starts with the people who hold programs and communities together. Their experience helps us understand what needs to work, where existing tools fall short and which improvements would make the greatest difference.',
             'Our purpose is to support the flourishing of the Dharma and, through that work, to be of benefit to all sentient beings.',
         ],
-        links: [
-            { label: 'Meet the team', href: routes.team },
-            { label: 'Share your center’s needs', href: routes.centerInquiry },
-        ],
+        links: [{ label: 'Meet the team', href: routes.team }],
     },
     sustainable: {
         heading: 'Affordable for centers. Sustainable for the future.',
@@ -82,7 +76,7 @@ export const home = {
         heading: 'Help shape what comes next',
         inquiry: {
             text: 'We welcome conversations with centers interested in Joyma. Tell us about your program, the systems you use and what you would like to make easier for your team.',
-            link: { label: 'Inquire about Joyma', href: routes.centerInquiry },
+            link: centerInquiryLink,
         },
         support: {
             text: 'If you would like to support the project financially or contribute your experience and skills, we would also be glad to hear from you.',

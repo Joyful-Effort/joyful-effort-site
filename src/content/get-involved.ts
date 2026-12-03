@@ -1,7 +1,7 @@
 /**
  * Get involved copy — originally from JE_Website_06_Get_Involved_Copy_v01.
  */
-import { mailto, routes } from './site';
+import { centerInquiryLink, mailto, routes } from './site';
 
 export const getInvolved = {
     hero: {
@@ -39,7 +39,7 @@ export const getInvolved = {
                 'The people running centers understand the details that software needs to get right. Tell us how your program works, where administration takes time and what would make the greatest difference to your team.',
                 'If your center is interested in Joyma, use the inquiry form to begin a conversation.',
             ],
-            link: { label: 'Inquire about Joyma', href: routes.centerInquiry },
+            link: centerInquiryLink,
             illustration: 'meditation',
         },
         {

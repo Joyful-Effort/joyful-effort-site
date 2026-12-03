@@ -58,7 +58,12 @@ export const about = {
          * Add `bio` (one string per paragraph) once the copy arrives; until then no "Read bio" is shown.
          */
         members: [
-            { name: 'Lauren', role: 'Founder', photo: laurenPhoto },
+            {
+                name: 'Lauren',
+                role: 'Founder',
+                photo: laurenPhoto,
+                bio: 'Lauren is a Dharma student who loves data, with board and executive-level service experience at FPMT centers including Thubten Norbu Ling and Institut Vajra Yogini. She is building software that eases the administrative burden on Dharma centers and helps students discover their favorite teachers and centers.',
+            },
             { name: 'João', role: 'Lead engineer (Meta Provide)', photo: joaoPhoto },
             { name: 'Paul', role: 'Operations', photo: paulPhoto },
             { name: 'Maile', role: 'UX Strategy & Design', photo: mailePhoto },

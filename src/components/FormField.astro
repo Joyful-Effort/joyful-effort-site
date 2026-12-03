@@ -32,7 +32,7 @@ const hintId = hint ? `${id}-hint` : undefined;
 const errorId = `${id}-error`;
 const describedBy = [hintId, errorId].filter(Boolean).join(' ');
 const controlClass =
-    'mt-3 block w-full border-2 border-navy bg-ivory-light px-4 py-3 text-navy placeholder:text-navy/50 focus:outline-none focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-coral aria-[invalid=true]:border-[#b3261e]';
+    'mt-3 block w-full border-2 border-navy bg-ivory-light px-4 py-3 text-navy placeholder:text-navy/50 focus-visible:outline-offset-2 aria-[invalid=true]:border-[#b3261e]';
 ---
 
 <div class="form-field" data-field={name}>

@@ -54,13 +54,18 @@ export const about = {
         /**
          * One entry per person, shown in this order. `photo` is an import from src/assets/team/;
          * without one, the frame shows the person's initial.
-         * PLACEHOLDERS: bios marked "to come" are waiting on copy from the team.
+         * PLACEHOLDERS: bios (and Robin's role) marked "to come" are waiting on copy from the team.
          */
         members: [
             { name: 'Lauren', role: 'Founder', bio: 'Bio to come.', photo: laurenPhoto },
-            { name: 'João', role: 'Lead engineer', bio: 'Bio to come.', photo: joaoPhoto },
+            { name: 'João', role: 'Lead engineer (Meta Provide)', bio: 'Bio to come.', photo: joaoPhoto },
             { name: 'Paul', role: 'Operations', bio: 'Bio to come.', photo: paulPhoto },
             { name: 'Maile', role: 'UI/UX designer', bio: 'Bio to come.', photo: mailePhoto },
+            { name: 'Mahyar', role: 'Engineer (Meta Provide)', bio: 'Bio to come.' },
+            { name: 'Matt', role: 'Strategic consultancy (Mindful Design)', bio: 'Bio to come.' },
+            { name: 'Rosie', role: 'Brand and communications (Mindful Design)', bio: 'Bio to come.' },
+            { name: 'Dion', role: 'Web design (Mindful Design)', bio: 'Bio to come.' },
+            { name: 'Robin', role: 'Role to come (Mindful Design)', bio: 'Bio to come.' },
         ] as TeamMember[],
     },
     centers: {

@@ -531,6 +531,21 @@ export const trustCenter = {
                     information: 'Legal documents and the emails we send them',
                     location: 'United States',
                 },
+                {
+                    name: 'FoundersIQ',
+                    purpose: 'Our accounting advisers, on a consultancy basis',
+                    information:
+                        'Our financial records and transactions in Xero, which include the names of people and organizations we pay',
+                    location: 'United States',
+                },
+                {
+                    name: 'Independent UX consultant',
+                    purpose:
+                        'Helps us design how centers use Joyma, especially the admin experience',
+                    information:
+                        'Our shared files and team conversations; test accounts on Joyma’s test copy',
+                    location: 'United States',
+                },
             ] satisfies TrustProvider[],
         },
         backLink: { label: 'Back to the Trust Center', href: routes.trustCenter },

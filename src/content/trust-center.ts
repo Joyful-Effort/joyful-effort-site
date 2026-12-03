@@ -472,6 +472,13 @@ export const trustCenter = {
                     location:
                         'Google’s global network; transfer terms being confirmed with our lawyers',
                 },
+                {
+                    name: 'Ciberseguridad720',
+                    purpose: 'Independent security testing of Joyma, which we commission',
+                    information:
+                        'What they can see while testing Joyma’s sign-in, account and server security',
+                    location: 'Spain (EU)',
+                },
             ] satisfies TrustProvider[],
             separateHeading: 'Separate from our providers',
             separate: [

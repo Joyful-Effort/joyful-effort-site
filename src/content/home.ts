@@ -54,7 +54,7 @@ export const home = {
             'Our approach starts with the people who hold programs and communities together. Their experience helps us understand what needs to work, where existing tools fall short and which improvements would make the greatest difference.',
             'Our purpose is to support the flourishing of the Dharma and, through that work, to be of benefit to all sentient beings.',
         ],
-        links: [centerInquiryLink, { label: 'Meet the team', href: routes.team }],
+        links: [{ label: 'Meet the team', href: routes.team }],
     },
     sustainable: {
         heading: 'Affordable for centers. Sustainable for the future.',

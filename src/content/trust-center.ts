@@ -485,7 +485,7 @@ export const trustCenter = {
             id: 'joyful-effort',
             heading: 'Joyful Effort',
             intro: [
-                'These are the tools our team uses to run Joyful Effort: email, team conversations and everyday work. They aren’t part of Joyma and don’t hold Joyma’s records, but they can handle information people send us or that our team works with.',
+                'These are the companies and tools that help us run Joyful Effort: email, team conversations, everyday work, and strategy, design and marketing. They aren’t part of how Joyma runs and don’t hold Joyma’s records, but they can handle information people send us or that our team works with.',
             ],
             purposeColumn: 'What we use it for',
             items: [
@@ -509,6 +509,14 @@ export const trustCenter = {
                     information:
                         'Whatever our team includes when using it, such as emails and documents. Under our plan, Anthropic doesn’t use this to train its models',
                     location: 'United States',
+                },
+                {
+                    name: 'Mindful Design',
+                    purpose:
+                        'Helps us with strategy, design and marketing, including our newsletters, under an agreement that covers handling personal information',
+                    information:
+                        'Contact details on our newsletter and marketing lists; our shared files and team conversations; test accounts on Joyma’s test copy',
+                    location: 'Global (an international agency with freelancers around the world)',
                 },
             ] satisfies TrustProvider[],
         },

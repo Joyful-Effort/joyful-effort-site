@@ -44,7 +44,7 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
     <Section tone="light">
         <p class="eyebrow">{about.peopleLabel}</p>
         <TextBlock heading={about.team.heading} paragraphs={about.team.paragraphs} class="mt-4 max-w-[44rem]" />
-        <div class="mt-10 grid gap-12 sm:grid-cols-2 md:mt-14 lg:grid-cols-4 lg:gap-x-10" data-reveal-group>
+        <div class="mt-10 grid gap-12 sm:grid-cols-2 md:mt-14 lg:grid-cols-3 lg:gap-x-12" data-reveal-group>
             {about.team.members.map((member, index) => <TeamMember member={member} variant={index} />)}
         </div>
 

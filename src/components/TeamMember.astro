@@ -1,7 +1,7 @@
 ---
 /**
  * One person in "Meet the team": a hand-framed square photo (or their initial until a
- * headshot is added), then name, role and a short bio.
+ * headshot is added), then name, role and a bio that folds out from "Read bio".
  */
 import { Image } from 'astro:assets';
 import type { TeamMember } from '@/content/about';
@@ -38,5 +38,21 @@ const { member, variant = 0 } = Astro.props;
     </HandFrame>
     <h3 class="h3 mt-7">{member.name}</h3>
     <p class="eyebrow mt-2">{member.role}</p>
-    <p class="mt-4">{member.bio}</p>
+    <details class="group mt-4">
+        <summary
+            class="flex cursor-pointer list-none items-center gap-3 py-1 font-medium [&::-webkit-details-marker]:hidden"
+        >
+            <span>Read bio<span class="sr-only"> for {member.name}</span></span>
+            <span
+                class="relative h-3.5 w-3.5 shrink-0 transition-transform duration-200 group-open:rotate-45 motion-reduce:transition-none"
+                aria-hidden="true"
+            >
+                <span class="absolute top-1/2 left-0 h-[2px] w-full -translate-y-1/2 rounded bg-current"></span>
+                <span class="absolute top-0 left-1/2 h-full w-[2px] -translate-x-1/2 rounded bg-current"></span>
+            </span>
+        </summary>
+        <div class="prose-je mt-3">
+            {(Array.isArray(member.bio) ? member.bio : [member.bio]).map((paragraph) => <p>{paragraph}</p>)}
+        </div>
+    </details>
 </article>

@@ -11,7 +11,8 @@ import { mailto, routes } from './site';
 export interface TeamMember {
     name: string;
     role: string;
-    bio: string;
+    /** One string per paragraph; shown in a fold-out "Read bio" panel so long bios never stretch the grid. */
+    bio: string | string[];
     photo?: ImageMetadata;
 }
 

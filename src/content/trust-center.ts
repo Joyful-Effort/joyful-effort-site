@@ -518,6 +518,19 @@ export const trustCenter = {
                         'Contact details on our newsletter and marketing lists; our shared files and team conversations; test accounts on Joyma’s test copy',
                     location: 'Global (an international agency with freelancers around the world)',
                 },
+                {
+                    name: 'Xero',
+                    purpose: 'Our accounting software. Not used by Joyma itself',
+                    information:
+                        'Our financial records, including contact and payment details for the people and organizations we pay or invoice',
+                    location: 'United States',
+                },
+                {
+                    name: 'J&O Law',
+                    purpose: 'Our lawyers, who advise on our legal documents',
+                    information: 'Legal documents and the emails we send them',
+                    location: 'United States',
+                },
             ] satisfies TrustProvider[],
         },
         backLink: { label: 'Back to the Trust Center', href: routes.trustCenter },

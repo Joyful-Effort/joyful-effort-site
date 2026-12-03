@@ -51,8 +51,14 @@
         text-wrap: pretty;
     }
 
+    /*
+     * The focus ring takes the element's text color: navy on ivory and yellow, ivory on navy.
+     * Coral was below the 3:1 contrast WCAG 1.4.11 asks for on ivory (2.56:1) and yellow (1.73:1).
+     * Navy-filled controls with ivory text sit on light backgrounds, so they set
+     * `focus-visible:outline-navy` (the skip link and the selected region tab).
+     */
     :focus-visible {
-        outline: 3px solid var(--color-coral);
+        outline: 3px solid currentColor;
         outline-offset: 3px;
     }
 

@@ -412,73 +412,106 @@ export const trustCenter = {
         heading: 'Service providers',
         lastUpdated: 'Last updated December 3, 2026',
         intro: [
-            'These are the companies that can handle information from Joyma, what they do for us and where. We run the database, file storage, search and sign-in ourselves on our own servers, so they aren’t separate companies here.',
-            'We’ll tell centers before we add or replace a provider that handles their information.',
+            'These are the companies that can handle information, what they do for us and where. They’re listed in two parts: the providers that help run Joyma, and the tools our own team uses to run Joyful Effort.',
         ],
         columns: {
             name: 'Provider',
-            purpose: 'What it does for Joyma',
             information: 'Information it handles',
             location: 'Where',
         },
-        items: [
-            {
-                name: 'Hetzner (Hetzner Online GmbH)',
-                purpose:
-                    'Hosts our servers (the app, database, files, search and sign-in system) and our encrypted backups',
-                information: 'Everything stored in Joyma',
-                location: 'Helsinki, Finland (EU); backups in the EU',
-            },
-            {
-                name: 'MetaProvide',
-                purpose:
-                    'Builds and runs Joyma for us: development, server operations, monitoring and technical support',
-                information:
-                    'Access to Joyma’s data when needed for support or fixing problems; server logs including IP addresses',
-                location: 'Sweden (EU); monitoring server in Germany (EU)',
-            },
-            {
-                name: 'Cloudflare',
-                purpose: 'Protects and speeds up connections to Joyma',
-                information: 'Connection details such as IP addresses and the pages requested',
-                location: 'Global network',
-            },
-            {
-                name: 'Resend',
-                purpose: 'Sends Joyma’s emails, such as confirmations and reminders',
-                information: 'Recipient name and email address, and the content of each email',
-                location: 'Sends from Ireland (EU); logs and email metadata stored in the US',
-            },
-            {
-                name: 'PostHog',
-                purpose:
-                    'Product analytics, from launch: shows us which pages and features are used, so we can improve Joyma. Runs only after someone accepts analytics cookies',
-                information:
-                    'A random user ID, the center’s ID and name, and the pages and actions used. No names, email addresses or phone numbers; session replay is off and form inputs aren’t recorded',
-                location: 'PostHog EU Cloud (EU)',
-            },
-            {
-                name: 'Google Tag Manager',
-                purpose:
-                    'Loads PostHog on Joyma’s pages, from launch. Sets no cookies and collects no analytics data itself',
-                information:
-                    'IP address and browser details when a page loads, before any cookie choice',
-                location:
-                    'Google’s global network; transfer terms being confirmed with our lawyers',
-            },
-            {
-                name: 'Google Workspace',
-                purpose:
-                    'Joyful Effort’s email inbox, for questions and requests sent to us. Not used by Joyma itself',
-                information: 'Whatever people include when they email us',
-                location: 'United States and other countries',
-            },
-        ] satisfies TrustProvider[],
-        separateHeading: 'Separate from our providers',
-        separate: [
-            '<strong>Stripe</strong> processes card payments through your center’s own Stripe account, under Stripe’s own terms. It isn’t our provider; your center has its own relationship with Stripe.',
-            '<strong>Google and Apple sign-in</strong> are used only if a practitioner chooses “Sign in with Google” or “Sign in with Apple”. The provider then confirms who they are to Joyma.',
-        ],
+        joyma: {
+            id: 'joyma',
+            heading: 'Joyma',
+            intro: [
+                'These providers help run Joyma and can handle information from it. We run the database, file storage, search and sign-in ourselves on our own servers, so they aren’t separate companies here.',
+                'We’ll tell centers before we add or replace a provider that handles their information.',
+            ],
+            purposeColumn: 'What it does for Joyma',
+            items: [
+                {
+                    name: 'Hetzner (Hetzner Online GmbH)',
+                    purpose:
+                        'Hosts our servers (the app, database, files, search and sign-in system) and our encrypted backups',
+                    information: 'Everything stored in Joyma',
+                    location: 'Helsinki, Finland (EU); backups in the EU',
+                },
+                {
+                    name: 'MetaProvide',
+                    purpose:
+                        'Builds and runs Joyma for us: development, server operations, monitoring and technical support',
+                    information:
+                        'Access to Joyma’s data when needed for support or fixing problems; server logs including IP addresses',
+                    location: 'Sweden (EU); monitoring server in Germany (EU)',
+                },
+                {
+                    name: 'Cloudflare',
+                    purpose: 'Protects and speeds up connections to Joyma',
+                    information: 'Connection details such as IP addresses and the pages requested',
+                    location: 'Global network',
+                },
+                {
+                    name: 'Resend',
+                    purpose: 'Sends Joyma’s emails, such as confirmations and reminders',
+                    information: 'Recipient name and email address, and the content of each email',
+                    location: 'Sends from Ireland (EU); logs and email metadata stored in the US',
+                },
+                {
+                    name: 'PostHog',
+                    purpose:
+                        'Product analytics, from launch: shows us which pages and features are used, so we can improve Joyma. Runs only after someone accepts analytics cookies',
+                    information:
+                        'A random user ID, the center’s ID and name, and the pages and actions used. No names, email addresses or phone numbers; session replay is off and form inputs aren’t recorded',
+                    location: 'PostHog EU Cloud (EU)',
+                },
+                {
+                    name: 'Google Tag Manager',
+                    purpose:
+                        'Loads PostHog on Joyma’s pages, from launch. Sets no cookies and collects no analytics data itself',
+                    information:
+                        'IP address and browser details when a page loads, before any cookie choice',
+                    location:
+                        'Google’s global network; transfer terms being confirmed with our lawyers',
+                },
+            ] satisfies TrustProvider[],
+            separateHeading: 'Separate from our providers',
+            separate: [
+                '<strong>Stripe</strong> processes card payments through your center’s own Stripe account, under Stripe’s own terms. It isn’t our provider; your center has its own relationship with Stripe.',
+                '<strong>Google and Apple sign-in</strong> are used only if a practitioner chooses “Sign in with Google” or “Sign in with Apple”. The provider then confirms who they are to Joyma.',
+            ],
+        },
+        // Joyful Effort's own team tools, not part of Joyma. Slack and Claude locations: confirm against
+        // our plans before merging (both default to the US).
+        joyfulEffort: {
+            id: 'joyful-effort',
+            heading: 'Joyful Effort',
+            intro: [
+                'These are the tools our team uses to run Joyful Effort: email, team conversations and everyday work. They aren’t part of Joyma and don’t hold Joyma’s records, but they can handle information people send us or that our team works with.',
+            ],
+            purposeColumn: 'What we use it for',
+            items: [
+                {
+                    name: 'Google Workspace',
+                    purpose:
+                        'Joyful Effort’s email inbox, for questions and requests sent to us. Not used by Joyma itself',
+                    information: 'Whatever people include when they email us',
+                    location: 'United States and other countries',
+                },
+                {
+                    name: 'Slack',
+                    purpose: 'Our team’s conversations and coordination. Not used by Joyma itself',
+                    information: 'Whatever our team includes in messages and shared files',
+                    location: 'United States',
+                },
+                {
+                    name: 'Claude (Anthropic)',
+                    purpose:
+                        'An AI assistant our team uses for writing, research and everyday work. Not used by Joyma itself',
+                    information:
+                        'Whatever our team includes when using it, such as emails and documents',
+                    location: 'United States',
+                },
+            ] satisfies TrustProvider[],
+        },
         backLink: { label: 'Back to the Trust Center', href: routes.trustCenter },
     },
 };

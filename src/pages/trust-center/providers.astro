@@ -6,12 +6,13 @@ import { trustCenter } from '@/content/trust-center';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 
 const { providers } = trustCenter;
-const { columns } = providers;
+const { columns, joyma, joyfulEffort } = providers;
+const groups = [joyma, joyfulEffort];
 ---
 
 <BaseLayout
     title={providers.heading}
-    description="The service providers that can handle information from Joyma, what they do and where."
+    description="The service providers that can handle information from Joyma and Joyful Effort, what they do and where."
 >
     <Section tone="light">
         <TextBlock
@@ -23,59 +24,101 @@ const { columns } = providers;
         />
         <p class="mt-4 text-sm font-medium">{providers.lastUpdated}</p>
 
-        <table class="mt-10 hidden w-full border-collapse text-left md:table">
-            <thead>
-                <tr class="border-b-2 border-navy">
-                    <th scope="col" class="py-3 pr-6 font-medium">{columns.name}</th>
-                    <th scope="col" class="py-3 pr-6 font-medium">{columns.purpose}</th>
-                    <th scope="col" class="py-3 pr-6 font-medium">{columns.information}</th>
-                    <th scope="col" class="py-3 font-medium">{columns.location}</th>
-                </tr>
-            </thead>
-            <tbody>
+        <nav aria-label="On this page" class="mt-6">
+            <ul class="flex flex-wrap gap-x-6 gap-y-2">
                 {
-                    providers.items.map((provider) => (
-                        <tr class="border-b border-navy/30 align-top">
-                            <th scope="row" class="py-4 pr-6 font-medium">{provider.name}</th>
-                            <td class="py-4 pr-6">{provider.purpose}</td>
-                            <td class="py-4 pr-6">{provider.information}</td>
-                            <td class="py-4">{provider.location}</td>
-                        </tr>
+                    groups.map((group) => (
+                        <li>
+                            <a href={`#${group.id}`} class="underline underline-offset-4">
+                                {group.heading}
+                            </a>
+                        </li>
                     ))
                 }
-            </tbody>
-        </table>
+            </ul>
+        </nav>
 
-        <ul class="mt-10 md:hidden">
-            {
-                providers.items.map((provider) => (
-                    <li class="border-b border-navy/30 py-5 first:border-t-2 first:border-t-navy">
-                        <h2 class="text-lg font-medium">{provider.name}</h2>
-                        <dl class="mt-3 grid gap-3">
-                            <div>
-                                <dt class="text-sm font-medium">{columns.purpose}</dt>
-                                <dd>{provider.purpose}</dd>
-                            </div>
-                            <div>
-                                <dt class="text-sm font-medium">{columns.information}</dt>
-                                <dd>{provider.information}</dd>
-                            </div>
-                            <div>
-                                <dt class="text-sm font-medium">{columns.location}</dt>
-                                <dd>{provider.location}</dd>
-                            </div>
-                        </dl>
-                    </li>
-                ))
-            }
-        </ul>
+        {
+            groups.map((group) => (
+                <section id={group.id} aria-labelledby={`${group.id}-heading`} class="mt-16 scroll-mt-32">
+                    <h2 id={`${group.id}-heading`} class="h2">
+                        {group.heading}
+                    </h2>
+                    <div class="prose-je mt-5 max-w-[44rem]">
+                        {group.intro.map((paragraph) => (
+                            <p>{paragraph}</p>
+                        ))}
+                    </div>
 
-        <div class="mt-14 max-w-[44rem]">
-            <h2 id="separate-from-our-providers" class="h3">{providers.separateHeading}</h2>
-            <div class="prose-je mt-5">
-                {providers.separate.map((paragraph) => <p set:html={paragraph} />)}
-            </div>
-            <LinkRow links={[providers.backLink]} allText class="mt-8" />
-        </div>
+                    <table class="mt-8 hidden w-full border-collapse text-left md:table">
+                        <thead>
+                            <tr class="border-b-2 border-navy">
+                                <th scope="col" class="py-3 pr-6 font-medium">
+                                    {columns.name}
+                                </th>
+                                <th scope="col" class="py-3 pr-6 font-medium">
+                                    {group.purposeColumn}
+                                </th>
+                                <th scope="col" class="py-3 pr-6 font-medium">
+                                    {columns.information}
+                                </th>
+                                <th scope="col" class="py-3 font-medium">
+                                    {columns.location}
+                                </th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {group.items.map((provider) => (
+                                <tr class="border-b border-navy/30 align-top">
+                                    <th scope="row" class="py-4 pr-6 font-medium">
+                                        {provider.name}
+                                    </th>
+                                    <td class="py-4 pr-6">{provider.purpose}</td>
+                                    <td class="py-4 pr-6">{provider.information}</td>
+                                    <td class="py-4">{provider.location}</td>
+                                </tr>
+                            ))}
+                        </tbody>
+                    </table>
+
+                    <ul class="mt-8 md:hidden">
+                        {group.items.map((provider) => (
+                            <li class="border-b border-navy/30 py-5 first:border-t-2 first:border-t-navy">
+                                <h3 class="text-lg font-medium">{provider.name}</h3>
+                                <dl class="mt-3 grid gap-3">
+                                    <div>
+                                        <dt class="text-sm font-medium">{group.purposeColumn}</dt>
+                                        <dd>{provider.purpose}</dd>
+                                    </div>
+                                    <div>
+                                        <dt class="text-sm font-medium">{columns.information}</dt>
+                                        <dd>{provider.information}</dd>
+                                    </div>
+                                    <div>
+                                        <dt class="text-sm font-medium">{columns.location}</dt>
+                                        <dd>{provider.location}</dd>
+                                    </div>
+                                </dl>
+                            </li>
+                        ))}
+                    </ul>
+
+                    {group === joyma && (
+                        <div class="mt-12 max-w-[44rem]">
+                            <h3 id="separate-from-our-providers" class="h3">
+                                {joyma.separateHeading}
+                            </h3>
+                            <div class="prose-je mt-5">
+                                {joyma.separate.map((paragraph) => (
+                                    <p set:html={paragraph} />
+                                ))}
+                            </div>
+                        </div>
+                    )}
+                </section>
+            ))
+        }
+
+        <LinkRow links={[providers.backLink]} allText class="mt-14" />
     </Section>
 </BaseLayout>

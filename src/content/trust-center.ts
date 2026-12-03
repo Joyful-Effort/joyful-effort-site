@@ -263,6 +263,61 @@ export const trustCenter = {
                 },
             ],
         },
+        {
+            // Kept deliberately minimal for now: only facts already stated elsewhere on this page.
+            // Add the technical detail (integration options, API docs, environments, etc.) as it's confirmed.
+            id: 'developers-and-website-administrators',
+            label: 'Developers & website admins',
+            heading: 'For the people who look after your center’s website',
+            intro: [
+                'If you build or look after a website for a center that uses Joyma, this section is for you. It brings together the technical information you need, and we’ll add to it as Joyma develops.',
+            ],
+            questions: [
+                {
+                    question: 'Working with Joyma on your center’s website',
+                    answer: [
+                        'We’re preparing technical guidance for developers and website administrators who work with Joyma. Joyma is still in development, so we’ll publish details here once they’re settled, rather than describe anything that may change.',
+                        'If you’re working on a center’s website now, get in touch and we’ll share what’s available and answer your questions directly.',
+                    ],
+                    links: [
+                        {
+                            label: 'Contact us about your website',
+                            href: mailto('Developer and website question'),
+                        },
+                    ],
+                },
+                {
+                    question: 'Payments and Stripe',
+                    answer: [
+                        '<strong>Your center’s own Stripe account.</strong> Joyma processes card payments through the center’s own Stripe account, under Stripe’s own terms.',
+                        '<strong>Card details.</strong> People enter card details directly with Stripe, so they never reach Joyma’s systems.',
+                    ],
+                    links: [
+                        { label: 'See our service providers', href: routes.trustCenterProviders },
+                    ],
+                },
+                {
+                    question: 'Hosting, security and technical documents',
+                    answer: [
+                        '<strong>Hosting.</strong> Joyma runs on servers we manage at Hetzner in Helsinki, Finland. Cloudflare protects and speeds up connections, and all connections to Joyma are encrypted.',
+                        '<strong>Technical documents.</strong> Our security measures document, a summary of our latest independent security review, and answers to security questionnaires are available on request.',
+                    ],
+                    links: [
+                        {
+                            label: 'Request security information',
+                            href: mailto('Security information request'),
+                        },
+                    ],
+                },
+                {
+                    question: 'Reporting a security issue',
+                    answer: [
+                        'If you think you’ve found a security problem in Joyma, email <a href="mailto:hello@joyfuleffort.com" class="underline underline-offset-4">hello@joyfuleffort.com</a>. We’ll acknowledge your report within two working days. Please don’t access or change other people’s information while testing.',
+                        'Our contact details for security reports are also published in machine-readable form at <a href="/.well-known/security.txt" class="underline underline-offset-4">/.well-known/security.txt</a>.',
+                    ],
+                },
+            ],
+        },
     ] satisfies TrustSection[],
     regions: {
         id: 'your-region',

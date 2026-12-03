@@ -1,7 +1,7 @@
 /**
  * About page copy — originally from JE_Website_02_About_Copy_v01.
  */
-import { mailto, routes } from './site';
+import { centerInquiryLink, mailto, routes } from './site';
 
 export const about = {
     hero: {
@@ -63,7 +63,7 @@ export const about = {
             'If you represent a Dharma center, would like to collaborate, or have a question about Joyful Effort, we’d be glad to hear from you.',
         ],
         links: [
-            { label: 'Inquire about Joyma', href: routes.centerInquiry },
+            centerInquiryLink,
             { label: 'Contact Joyful Effort', href: mailto('Contact Joyful Effort') },
         ],
     },

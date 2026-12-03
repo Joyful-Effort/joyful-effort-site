@@ -10,7 +10,7 @@ import ivyLogo from '@/assets/centers/institut-vajra-yogini-horizontal.png';
 import jamyangLogo from '@/assets/centers/jamyang-london.svg';
 import shantidevaLogo from '@/assets/centers/shantideva.png';
 import tnlLogo from '@/assets/centers/thubten-norbu-ling.svg';
-import { routes, type SiteLink } from './site';
+import { centerInquiryLink, routes, type SiteLink } from './site';
 
 export const roadmap = {
     hero: {
@@ -82,7 +82,7 @@ export const roadmap = {
         invitation: {
             heading: 'Could your center test Joyma?',
             text: 'We’d love to hear from more centers who would like to explore Joyma and share feedback. Tell us about your center and your program.',
-            link: { label: 'Inquire for your center', href: routes.centerInquiry },
+            link: centerInquiryLink,
         },
     },
     /**

@@ -7,6 +7,7 @@ import Section from '@/components/Section.astro';
 import SplitHero from '@/components/SplitHero.astro';
 import TextBlock from '@/components/TextBlock.astro';
 import { roadmap } from '@/content/roadmap';
+import { isPrimaryAction } from '@/content/site';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 ---
 
@@ -80,7 +81,9 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
                             )}
                             {step.link && (
                                 <div class="mt-7">
-                                    <Button href={step.link.href}>{step.link.label}</Button>
+                                    <Button href={step.link.href} variant={isPrimaryAction(step.link.href) ? 'primary' : 'text'}>
+                                        {step.link.label}
+                                    </Button>
                                 </div>
                             )}
                         </article>

@@ -1,6 +1,10 @@
 ---
-/** A row of calls to action: the first is a coral button, the rest are text links. */
-import type { SiteLink } from '@/content/site';
+/**
+ * A row of calls to action. Only the site's main action (the center inquiry) is drawn as a coral
+ * button; every other link is a text link with an arrow. `allText` forces text links throughout,
+ * for places where a coral button would compete with something more important, such as a form.
+ */
+import { isPrimaryAction, type SiteLink } from '@/content/site';
 import Button from './Button.astro';
 
 interface Props {
@@ -16,10 +20,10 @@ const { links, tone = 'navy', allText = false, class: className = '' } = Astro.p
 {
     links.length > 0 && (
         <div class:list={['flex flex-wrap items-center gap-x-8 gap-y-3', className]}>
-            {links.map((link, index) => (
+            {links.map((link) => (
                 <Button
                     href={link.href}
-                    variant={index === 0 && !allText ? 'primary' : 'text'}
+                    variant={!allText && isPrimaryAction(link.href) ? 'primary' : 'text'}
                     tone={tone}
                 >
                     {link.label}

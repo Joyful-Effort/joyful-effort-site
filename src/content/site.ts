@@ -12,14 +12,17 @@ export interface SiteLink {
 
 export const contactEmail = 'hello@joyfuleffort.com';
 
-/** For policy requests, as named in the published policies. */
+/** Legal documents, policy requests and complaints, as named in the published policies. */
 export const legalEmail = 'legal@joyfuleffort.com';
+
+/** Security reports and security document requests, as named in the published policies. */
+export const securityEmail = 'security@joyfuleffort.com';
 
 /** Joyma's own website. */
 export const joymaSite = 'https://joyma.co';
 
-export function mailto(subject: string): string {
-    return `mailto:${contactEmail}?subject=${encodeURIComponent(subject)}`;
+export function mailto(subject: string, to: string = contactEmail): string {
+    return `mailto:${to}?subject=${encodeURIComponent(subject)}`;
 }
 
 /** Link destinations used across pages, so every label points to one place. */

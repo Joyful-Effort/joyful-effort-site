@@ -38,7 +38,7 @@ This policy covers behavior within Joyful Effort's own work: our team, our partn
 
 In the first instance, raise any concern about a center, an event, a teaching, a teacher or a student directly with that Dharma center, under its own policies. The center leads the response, and we support it. If someone may be at risk, our [Safeguarding Statement](/trust-center/policies/safeguarding-statement) applies.
 
-For concerns about Joyful Effort itself, email the Joyful Effort team lead, Lauren.
+For concerns about Joyful Effort itself, email the Joyful Effort team lead, Lauren, at [team@joyfuleffort.com](mailto:team@joyfuleffort.com).
 
 ## How we respond
 

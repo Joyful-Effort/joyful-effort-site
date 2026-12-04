@@ -34,7 +34,7 @@ This statement applies to Joyful Effort's leadership, staff, volunteers and cont
 
 - Each center's records are kept separate at the data level, so one center can never see another's.
 - Centers decide what each staff role can see, so information about children or adults at risk can be limited to the people who need it.
-- Joyma asks only for what a center needs. For most activities, date of birth, gender, phone and address are optional, except in the case of residential retreat centres,and where required by the centre, and Joyma does not ask for health information. Where a center offers accommodation, it may need more, such as an emergency contact, dietary needs or whether an overnight guest is under 18. The center decides what it needs, who on its team can see it, and how it keeps guests safe under its own safeguarding policy.
+- Joyma asks only for what a center needs. For most activities, date of birth, gender, phone and address are optional, except in the case of residential retreat centers, and where required by the center, and Joyma does not ask for health information. Where a center offers accommodation, it may need more, such as an emergency contact, dietary needs or whether an overnight guest is under 18. The center decides what it needs, who on its team can see it, and how it keeps guests safe under its own safeguarding policy.
 - Joyma does not offer direct messaging between practitioners.
 
 ### Information about children

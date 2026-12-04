@@ -1,0 +1,56 @@
+---
+title: Data Retention and Deletion Policy
+description: How long we keep information, and how we delete it.
+created: Created November 2026
+nextReview: Next review November 2027
+---
+
+## Purpose and scope
+
+This policy sets out how long Joyful Effort, LLC keeps information and how we delete it. It covers information in Joyma, in our backups and logs, and in our own company systems such as email.
+
+Responsibility follows who decides how information is used. Each center controls the records it gathers for its own activities, and we keep or delete them on its instructions. Joyful Effort is responsible for practitioners' Joyma accounts and our own business records. This policy sets the periods we commit to. How deletion is carried out, such as the tools and schedules used, is kept in MetaProvide's technical documentation, so this policy does not need to change each time those details do.
+
+## Principles
+
+- We keep information only as long as we need it for the purpose it was collected, or as long as the law requires.
+- Centers can export their records at any time, and decide how long to keep them while they use Joyma.
+- When information is no longer needed, we delete it securely, including from backups within a set period.
+- We collect only the information we need, and keep it no longer than we need it.
+
+## Retention schedule
+
+| Information | Who decides | How long we keep it |
+| --- | --- | --- |
+| Center records (registrations, attendance, courses, memberships, payment records) | The center | While the center uses Joyma, unless the center deletes it sooner; then as below |
+| Center records after a center leaves | The center, then us | Export window of 90 days, including one assisted export delivered within 10 business days of a request and at least 30 days to check it; then deleted within 30 days, except what we must legally keep |
+| Practitioner Joyma account (name, email, profile, settings) | Joyful Effort | Until the practitioner deletes it from their settings, or after 3 years with no sign-in, when we email them and delete it 30 days later |
+| Sign-in records (IP address, browser) | Joyful Effort | 12 months |
+| Server logs | Joyful Effort | 30 days |
+| Email delivery logs, and Joyma's own copies of the emails it sends | Joyful Effort | Joyma's copies for 12 months; delivery logs for our email delivery provider's standard period |
+| Backups | Joyful Effort | Up to 2 years, after which deleted data is gone from backups too |
+| Emails and requests sent to Joyful Effort | Joyful Effort | 2 years after the matter closes |
+| Security incident records | Joyful Effort | At least 5 years |
+| Company finance and tax records | Joyful Effort | 7 years after we file the tax return they relate to, the longest period US federal and Virginia tax rules usually require (see our Anti-Money Laundering Policy) |
+
+## Deletion in practice
+
+### When a center leaves Joyma
+
+The center has time to export its records before its account closes. We then delete the center's information from Joyma, and from backups as they expire, except anything we are legally required to keep. We confirm in writing when deletion is complete, and when the remaining backups have expired.
+
+### When a practitioner deletes their account
+
+Practitioners can delete their own Joyma account from their settings. This removes their account, but not the records a center keeps about its own activities, such as past registrations; those are the center's to manage. Practitioners who want those removed can ask the center, or contact us and we will pass the request on.
+
+### Backups
+
+Deleted information can remain in encrypted backups until they expire, which takes up to two years. Backups are not used to restore deleted information except to recover from an incident, and any deletions are reapplied before restored information is used again.
+
+### Legal holds
+
+If we must keep information for a legal claim, investigation or regulator, we pause deletion for that information only, and resume it when the hold ends.
+
+## Review
+
+This policy is reviewed at least once a year and whenever we add a new type of information or provider.

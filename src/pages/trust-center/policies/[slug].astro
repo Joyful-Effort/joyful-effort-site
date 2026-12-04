@@ -1,0 +1,36 @@
+---
+import { getCollection } from 'astro:content';
+import LinkRow from '@/components/LinkRow.astro';
+import Section from '@/components/Section.astro';
+import { trustCenter } from '@/content/trust-center';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { enhancePolicyTables } from '@/lib/policy-tables';
+
+export async function getStaticPaths() {
+    const policies = await getCollection('policies');
+    return policies.map((policy) => ({ params: { slug: policy.id }, props: { policy } }));
+}
+
+const { policy } = Astro.props;
+// The approved policy text, rendered from Markdown; only its tables are given extra markup.
+const html = enhancePolicyTables(policy.rendered?.html ?? '');
+const { policies } = trustCenter;
+---
+
+<BaseLayout title={policy.data.title} description={policy.data.description}>
+    <Section tone="light">
+        <div class="max-w-[44rem]">
+            <p class="eyebrow mb-4">{trustCenter.heading}</p>
+            <h1 class="h1 scroll-mt-28">{policy.data.title}</h1>
+
+            <div class="prose-je prose-policy mt-10" set:html={html} />
+
+            <div class="mt-12 border-l-4 border-sunshine pl-5 text-sm font-medium">
+                <p>{policy.data.created}</p>
+                <p class="mt-1">{policy.data.nextReview}</p>
+            </div>
+        </div>
+
+        <LinkRow links={[policies.indexLink, policies.backLink]} allText class="mt-14" />
+    </Section>
+</BaseLayout>

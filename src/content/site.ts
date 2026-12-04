@@ -12,11 +12,17 @@ export interface SiteLink {
 
 export const contactEmail = 'hello@joyfuleffort.com';
 
+/** Legal documents, policy requests and complaints, as named in the published policies. */
+export const legalEmail = 'legal@joyfuleffort.com';
+
+/** Security reports and security document requests, as named in the published policies. */
+export const securityEmail = 'security@joyfuleffort.com';
+
 /** Joyma's own website. */
 export const joymaSite = 'https://joyma.co';
 
-export function mailto(subject: string): string {
-    return `mailto:${contactEmail}?subject=${encodeURIComponent(subject)}`;
+export function mailto(subject: string, to: string = contactEmail): string {
+    return `mailto:${to}?subject=${encodeURIComponent(subject)}`;
 }
 
 /** Link destinations used across pages, so every label points to one place. */
@@ -30,6 +36,7 @@ export const routes = {
     roadmap: '/roadmap',
     trustCenter: '/trust-center',
     trustCenterProviders: '/trust-center/providers',
+    trustCenterPolicies: '/trust-center/policies',
     getInvolved: '/get-involved',
     centerInquiry: '/get-involved/center-inquiry',
     inquire: '/inquire',
@@ -105,6 +112,7 @@ export const footer = {
                 },
                 { label: 'Your region', href: `${routes.trustCenter}#your-region` },
                 { label: 'Service providers', href: routes.trustCenterProviders },
+                { label: 'Policies', href: routes.trustCenterPolicies },
             ],
         },
     ] satisfies { heading: string; links: SiteLink[] }[],

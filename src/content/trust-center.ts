@@ -4,7 +4,7 @@
  * (27–28 Oct 2026). Update that file and this one together: the page makes factual claims about
  * hosting, providers, security and certification that must stay true.
  */
-import { mailto, routes, type SiteLink } from './site';
+import { legalEmail, mailto, routes, type SiteLink, securityEmail } from './site';
 
 export interface TrustQuestion {
     question: string;
@@ -78,7 +78,7 @@ export const trustCenter = {
         paragraphs: [
             'Choosing software means entrusting it with part of your center’s everyday work—and the information your community shares with you. Here you can explore Joyful Effort’s approach to security, privacy and reliable service, and find the information your team needs to assess Joyma.',
         ],
-        lastUpdated: 'Last updated December 3, 2026',
+        lastUpdated: 'Last updated December 4, 2026',
         notice: legalReview,
     },
     sections: [
@@ -124,7 +124,7 @@ export const trustCenter = {
                 {
                     question: 'How will security issues be handled?',
                     answer: [
-                        '<strong>Reporting a concern.</strong> If you think you’ve found a security problem in Joyma, email <a href="mailto:hello@joyfuleffort.com" class="underline underline-offset-4">hello@joyfuleffort.com</a>. We’ll acknowledge your report within two working days, keep you updated while we look into it, and tell you when it’s fixed. Please don’t access or change other people’s information while testing. We don’t run a paid bug bounty, but we’re grateful for every report.',
+                        `<strong>Reporting a concern.</strong> If you think you’ve found a security problem in Joyma, email <a href="mailto:${securityEmail}" class="underline underline-offset-4">${securityEmail}</a>. We’ll acknowledge your report within two working days, keep you updated while we look into it, and tell you when it’s fixed. Please don’t access or change other people’s information while testing. We don’t run a paid bug bounty, but we’re grateful for every report.`,
                         '<strong>How we respond.</strong> We assess each report, fix the most serious issues first, and check the fix before closing it. We apply critical security updates to our servers and the software Joyma depends on within 14 days, and we have Joyma reviewed by independent security specialists.',
                         '<strong>If your center’s information is affected.</strong> We’ll tell your center’s administrators without undue delay, explain what happened and what we’re doing about it, and help you with any notifications you need to make. Our data processing agreement sets out the details.',
                     ],
@@ -165,7 +165,7 @@ export const trustCenter = {
                         { label: 'See our service providers', href: routes.trustCenterProviders },
                         {
                             label: 'Request the data processing agreement',
-                            href: mailto('Center Data Processing Agreement'),
+                            href: mailto('Center Data Processing Agreement', legalEmail),
                         },
                     ],
                 },
@@ -215,7 +215,7 @@ export const trustCenter = {
                     links: [
                         {
                             label: 'Request the data processing agreement',
-                            href: mailto('Center Data Processing Agreement'),
+                            href: mailto('Center Data Processing Agreement', legalEmail),
                         },
                     ],
                 },
@@ -228,7 +228,7 @@ export const trustCenter = {
                     links: [
                         {
                             label: 'Request the terms for centers',
-                            href: mailto('Terms for centers'),
+                            href: mailto('Terms for centers', legalEmail),
                         },
                     ],
                 },
@@ -240,9 +240,16 @@ export const trustCenter = {
                     links: [
                         {
                             label: 'Request security information',
-                            href: mailto('Security information request'),
+                            href: mailto('Security information request', securityEmail),
                         },
                     ],
+                },
+                {
+                    question: 'Joyful Effort policies',
+                    answer: [
+                        'Our policies set out how we work with centers, practitioners and partners. Some are published in full; others are available to centers and partners on request.',
+                    ],
+                    links: [{ label: 'See our policies', href: routes.trustCenterPolicies }],
                 },
                 {
                     question: 'Certifications, audits & supporting evidence',
@@ -256,11 +263,11 @@ export const trustCenter = {
                         { label: 'Verify the certificate', href: certificateSearch },
                         {
                             label: 'Request a copy of the certificate',
-                            href: mailto('Cyber Essentials certificate'),
+                            href: mailto('Cyber Essentials certificate', securityEmail),
                         },
                         {
                             label: 'Request the review summary',
-                            href: mailto('Security review summary'),
+                            href: mailto('Security review summary', securityEmail),
                         },
                     ],
                 },
@@ -308,14 +315,14 @@ export const trustCenter = {
                     links: [
                         {
                             label: 'Request security information',
-                            href: mailto('Security information request'),
+                            href: mailto('Security information request', securityEmail),
                         },
                     ],
                 },
                 {
                     question: 'Reporting a security issue',
                     answer: [
-                        'If you think you’ve found a security problem in Joyma, email <a href="mailto:hello@joyfuleffort.com" class="underline underline-offset-4">hello@joyfuleffort.com</a>. We’ll acknowledge your report within two working days. Please don’t access or change other people’s information while testing.',
+                        `If you think you’ve found a security problem in Joyma, email <a href="mailto:${securityEmail}" class="underline underline-offset-4">${securityEmail}</a>. We’ll acknowledge your report within two working days. Please don’t access or change other people’s information while testing.`,
                         'Our contact details for security reports are also published in machine-readable form at <a href="/.well-known/security.txt" class="underline underline-offset-4">/.well-known/security.txt</a>.',
                     ],
                 },
@@ -555,6 +562,48 @@ export const trustCenter = {
                 },
             ] satisfies TrustProvider[],
         },
+        backLink: { label: 'Back to the Trust Center', href: routes.trustCenter },
+    },
+    policies: {
+        heading: 'Policies',
+        intro: [
+            'These policies set out how Joyful Effort works: how we treat people, look after information and respond when something goes wrong. Some are published here in full, and others are shared with centers and partners on request.',
+        ],
+        published: {
+            id: 'published-policies',
+            heading: 'Published policies',
+        },
+        onRequest: {
+            id: 'available-on-request',
+            heading: 'Available on request',
+            email: legalEmail,
+            /** Shown before and after the email address, which is a link. */
+            requestBefore: 'Centers and partners can request any of these policies by emailing ',
+            requestAfter: '.',
+            items: [
+                {
+                    name: 'Business Continuity and Disaster Recovery Policy',
+                    description: 'How we keep Joyma running and recover from disruption.',
+                },
+                {
+                    name: 'Information Security and Incident Response Policy',
+                    description: 'How we protect data and respond to incidents.',
+                },
+                {
+                    name: 'Anti-Money Laundering Policy',
+                    description: 'How we guard against financial crime.',
+                },
+                {
+                    name: 'Sanctions Compliance Policy',
+                    description: 'How we meet US, UK and EU sanctions rules.',
+                },
+                {
+                    name: 'Contractor Engagement and Classification Policy',
+                    description: 'How we work with and pay contractors.',
+                },
+            ],
+        },
+        indexLink: { label: 'All policies', href: routes.trustCenterPolicies },
         backLink: { label: 'Back to the Trust Center', href: routes.trustCenter },
     },
 };

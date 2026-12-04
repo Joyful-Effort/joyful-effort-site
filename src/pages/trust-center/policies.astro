@@ -1,0 +1,75 @@
+---
+import { getCollection } from 'astro:content';
+import Arrow from '@/components/Arrow.astro';
+import LinkRow from '@/components/LinkRow.astro';
+import Section from '@/components/Section.astro';
+import TextBlock from '@/components/TextBlock.astro';
+import { routes } from '@/content/site';
+import { trustCenter } from '@/content/trust-center';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+
+const { policies } = trustCenter;
+const { published, onRequest } = policies;
+const publishedPolicies = (await getCollection('policies')).sort((a, b) =>
+    a.data.title.localeCompare(b.data.title),
+);
+---
+
+<BaseLayout
+    title={policies.heading}
+    description="Joyful Effort’s policies: those published in full, and those available to centers and partners on request."
+>
+    <Section tone="light">
+        <TextBlock
+            eyebrow={trustCenter.heading}
+            heading={policies.heading}
+            level="h1"
+            paragraphs={policies.intro}
+            class="max-w-[44rem]"
+        />
+
+        <section id={published.id} aria-labelledby={`${published.id}-heading`} class="mt-16 scroll-mt-32">
+            <h2 id={`${published.id}-heading`} class="h2">{published.heading}</h2>
+            <ul class="mt-8 max-w-[44rem]">
+                {
+                    publishedPolicies.map((policy) => (
+                        <li class="border-b border-navy/30 py-5 first:border-t-2 first:border-t-navy">
+                            <a
+                                href={`${routes.trustCenterPolicies}/${policy.id}`}
+                                class="group inline-flex items-center gap-2 text-lg font-medium underline underline-offset-4"
+                            >
+                                {policy.data.title}
+                                <Arrow class="shrink-0 transition-transform duration-200 group-hover:translate-x-0.5 motion-reduce:transform-none" />
+                            </a>
+                            <p class="mt-1">{policy.data.description}</p>
+                        </li>
+                    ))
+                }
+            </ul>
+        </section>
+
+        <section id={onRequest.id} aria-labelledby={`${onRequest.id}-heading`} class="mt-16 scroll-mt-32">
+            <h2 id={`${onRequest.id}-heading`} class="h2">{onRequest.heading}</h2>
+            <ul class="mt-8 max-w-[44rem]">
+                {
+                    onRequest.items.map((item) => (
+                        <li class="border-b border-navy/30 py-5 first:border-t-2 first:border-t-navy">
+                            <p class="text-lg font-medium">{item.name}</p>
+                            <p class="mt-1">{item.description}</p>
+                        </li>
+                    ))
+                }
+            </ul>
+            <div class="mt-8 max-w-[44rem] border-l-4 border-sunshine pl-5">
+                <p>
+                    {onRequest.requestBefore}<a
+                        href={`mailto:${onRequest.email}`}
+                        class="font-medium underline underline-offset-4">{onRequest.email}</a
+                    >{onRequest.requestAfter}
+                </p>
+            </div>
+        </section>
+
+        <LinkRow links={[policies.backLink]} allText class="mt-14" />
+    </Section>
+</BaseLayout>

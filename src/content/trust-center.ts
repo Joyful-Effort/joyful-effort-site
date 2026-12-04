@@ -4,7 +4,7 @@
  * (27–28 Oct 2026). Update that file and this one together: the page makes factual claims about
  * hosting, providers, security and certification that must stay true.
  */
-import { mailto, routes, type SiteLink } from './site';
+import { legalEmail, mailto, routes, type SiteLink } from './site';
 
 export interface TrustQuestion {
     question: string;
@@ -243,6 +243,13 @@ export const trustCenter = {
                             href: mailto('Security information request'),
                         },
                     ],
+                },
+                {
+                    question: 'Joyful Effort policies',
+                    answer: [
+                        'Our policies set out how we work with centers, practitioners and partners. Some are published in full; others are available to centers and partners on request.',
+                    ],
+                    links: [{ label: 'See our policies', href: routes.trustCenterPolicies }],
                 },
                 {
                     question: 'Certifications, audits & supporting evidence',
@@ -555,6 +562,48 @@ export const trustCenter = {
                 },
             ] satisfies TrustProvider[],
         },
+        backLink: { label: 'Back to the Trust Center', href: routes.trustCenter },
+    },
+    policies: {
+        heading: 'Policies',
+        intro: [
+            'These policies set out how Joyful Effort works: how we treat people, look after information and respond when something goes wrong. Some are published here in full, and others are shared with centers and partners on request.',
+        ],
+        published: {
+            id: 'published-policies',
+            heading: 'Published policies',
+        },
+        onRequest: {
+            id: 'available-on-request',
+            heading: 'Available on request',
+            email: legalEmail,
+            /** Shown before and after the email address, which is a link. */
+            requestBefore: 'Centers and partners can request any of these policies by emailing ',
+            requestAfter: '.',
+            items: [
+                {
+                    name: 'Business Continuity and Disaster Recovery Policy',
+                    description: 'How we keep Joyma running and recover from disruption.',
+                },
+                {
+                    name: 'Information Security and Incident Response Policy',
+                    description: 'How we protect data and respond to incidents.',
+                },
+                {
+                    name: 'Anti-Money Laundering Policy',
+                    description: 'How we guard against financial crime.',
+                },
+                {
+                    name: 'Sanctions Compliance Policy',
+                    description: 'How we meet US, UK and EU sanctions rules.',
+                },
+                {
+                    name: 'Contractor Engagement and Classification Policy',
+                    description: 'How we work with and pay contractors.',
+                },
+            ],
+        },
+        indexLink: { label: 'All policies', href: routes.trustCenterPolicies },
         backLink: { label: 'Back to the Trust Center', href: routes.trustCenter },
     },
 };

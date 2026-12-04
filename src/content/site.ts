@@ -12,6 +12,9 @@ export interface SiteLink {
 
 export const contactEmail = 'hello@joyfuleffort.com';
 
+/** For policy requests, as named in the published policies. */
+export const legalEmail = 'legal@joyfuleffort.com';
+
 /** Joyma's own website. */
 export const joymaSite = 'https://joyma.co';
 
@@ -30,6 +33,7 @@ export const routes = {
     roadmap: '/roadmap',
     trustCenter: '/trust-center',
     trustCenterProviders: '/trust-center/providers',
+    trustCenterPolicies: '/trust-center/policies',
     getInvolved: '/get-involved',
     centerInquiry: '/get-involved/center-inquiry',
     inquire: '/inquire',
@@ -105,6 +109,7 @@ export const footer = {
                 },
                 { label: 'Your region', href: `${routes.trustCenter}#your-region` },
                 { label: 'Service providers', href: routes.trustCenterProviders },
+                { label: 'Policies', href: routes.trustCenterPolicies },
             ],
         },
     ] satisfies { heading: string; links: SiteLink[] }[],

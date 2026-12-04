@@ -14,8 +14,9 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 
 const { hero, sections, regions, contact } = trustCenter;
 const pageLinks = [...sections, regions];
-// Service providers is its own page, so it closes the bar as an arrow link rather than a section link.
+// Service providers and Policies are their own pages, so they close the bar as arrow links rather than section links.
 const providersLink = { label: trustCenter.providers.heading, href: routes.trustCenterProviders };
+const policiesLink = { label: trustCenter.policies.heading, href: routes.trustCenterPolicies };
 ---
 
 <BaseLayout
@@ -33,7 +34,7 @@ const providersLink = { label: trustCenter.providers.heading, href: routes.trust
     <!--
         Section links stay pinned just below the site header while reading, with the section
         in view underlined. It sits directly in <main> so it can stay pinned down the whole page.
-        The last link goes to the separate Service providers page and is not part of that tracking.
+        The last two links go to the separate Service providers and Policies pages and are not part of that tracking.
     -->
     <nav
         aria-label={trustCenter.heading}
@@ -55,15 +56,19 @@ const providersLink = { label: trustCenter.providers.heading, href: routes.trust
                         </li>
                     ))
                 }
-                <li class="border-l border-navy/20 pl-6">
-                    <a
-                        href={providersLink.href}
-                        class="group inline-flex min-h-12 items-center gap-2 font-medium underline-offset-[6px] hover:underline"
-                    >
-                        {providersLink.label}
-                        <Arrow class="transition-transform duration-200 group-hover:translate-x-0.5 motion-reduce:transform-none" />
-                    </a>
-                </li>
+                {
+                    [providersLink, policiesLink].map((link, index) => (
+                        <li class:list={[index === 0 && 'border-l border-navy/20 pl-6']}>
+                            <a
+                                href={link.href}
+                                class="group inline-flex min-h-12 items-center gap-2 font-medium underline-offset-[6px] hover:underline"
+                            >
+                                {link.label}
+                                <Arrow class="transition-transform duration-200 group-hover:translate-x-0.5 motion-reduce:transform-none" />
+                            </a>
+                        </li>
+                    ))
+                }
             </ul>
         </div>
     </nav>

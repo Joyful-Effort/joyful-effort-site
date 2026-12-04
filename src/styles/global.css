@@ -113,6 +113,86 @@
         margin-top: 1rem;
     }
 
+    /* Full policy text from Markdown: headings, lists, tables and links, in the site's type scale. */
+    .prose-policy h2 {
+        margin-top: 3rem;
+        font-size: clamp(1.625rem, 1.3rem + 1.2vw, 2.125rem);
+    }
+
+    .prose-policy h3 {
+        margin-top: 2rem;
+        font-size: 1.375rem;
+        line-height: 1.2;
+    }
+
+    .prose-policy > :first-child {
+        margin-top: 0;
+    }
+
+    .prose-policy ul,
+    .prose-policy ol {
+        padding-left: 1.5rem;
+    }
+
+    .prose-policy ul {
+        list-style-type: disc;
+    }
+
+    .prose-policy ol {
+        list-style-type: decimal;
+    }
+
+    .prose-policy li + li {
+        margin-top: 0.5rem;
+    }
+
+    .prose-policy li::marker {
+        font-weight: 500;
+    }
+
+    .prose-policy a {
+        font-weight: 500;
+        text-decoration-line: underline;
+        text-underline-offset: 4px;
+        overflow-wrap: anywhere;
+    }
+
+    .prose-policy .table-scroll {
+        margin-top: 1.5rem;
+        overflow-x: auto;
+    }
+
+    .prose-policy table {
+        width: 100%;
+        min-width: 36rem;
+        border-collapse: collapse;
+        text-align: left;
+        font-size: 1rem;
+    }
+
+    .prose-policy thead tr {
+        border-bottom: 2px solid var(--color-navy);
+    }
+
+    .prose-policy tbody tr {
+        border-bottom: 1px solid color-mix(in srgb, var(--color-navy) 30%, transparent);
+        vertical-align: top;
+    }
+
+    .prose-policy th,
+    .prose-policy td {
+        padding: 0.75rem 1.25rem 0.75rem 0;
+    }
+
+    .prose-policy th {
+        font-weight: 500;
+    }
+
+    .prose-policy th:last-child,
+    .prose-policy td:last-child {
+        padding-right: 0;
+    }
+
     .hand-stroke {
         pointer-events: none;
         overflow: visible;

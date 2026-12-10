@@ -54,6 +54,36 @@ export const roadmap = {
                 text: 'Registration confirmations and event-change messages are available, with templates centers can edit.',
                 illustration: 'communications',
             },
+            {
+                heading: 'Payments',
+                text: 'Participants pay by card, and payments go straight into your center’s own Stripe account. Staff can issue refunds and send payment links, and participants receive invoices and receipts.',
+                illustration: 'generosity',
+            },
+            {
+                heading: 'Study spaces',
+                text: 'A place for students to keep their Dharma study resources and prayer materials, linked to their Moodle courses, and to track their attendance at teachings.',
+                illustration: 'prayer-book',
+            },
+            {
+                heading: 'Your center’s registration pages',
+                text: 'Each center has its own public pages in Joyma, where people can browse its events and register.',
+                illustration: 'butter-lamp',
+            },
+            {
+                heading: 'Check-in on the day',
+                text: 'Staff can check people in as they arrive, so attendance is recorded as the event happens.',
+                illustration: 'hospitality',
+            },
+            {
+                heading: 'Exporting registrations',
+                text: 'Staff can download registrations, with each participant’s details and attendance, whenever they need them.',
+                illustration: 'laptop-admin',
+            },
+            {
+                heading: 'One secure account',
+                text: 'People sign in with a password, a passkey, or their Google or Apple account, and can add two-step verification. One Joyma account works at every participating center.',
+                illustration: 'meditation',
+            },
         ],
     },
     participatingCenters: {
@@ -126,16 +156,12 @@ export const roadmap = {
             text: 'Recently completed with our partner centers.',
             items: [
                 {
-                    title: 'Payments',
-                    text: 'Card payments through Stripe, with refunds, payment links, invoices and receipts.',
-                },
-                {
                     title: 'Memberships rebuilt',
                     text: 'Reworked based on feedback from our partner centers.',
                 },
                 {
-                    title: 'Study spaces',
-                    text: 'A place for students to keep their Dharma study resources and prayer materials, and track their attendance at teachings.',
+                    title: 'Sliding-scale memberships',
+                    text: 'Members can choose the level they pay at, and centers get guided setup for their plans.',
                 },
                 {
                     title: 'Security',

@@ -296,7 +296,8 @@ export const trustCenter = {
                 {
                     question: 'What information does the Joyma API share?',
                     answer: [
-                        'The API shares the information your center publishes about its activities: events, sessions and dates, booking options, teachers, venues, categories, tags and levels.',
+                        'The API shares information about your center’s activities: events, sessions and dates, booking options, teachers, venues, categories, tags and levels. It includes events you haven’t published yet, so your website decides what to show.',
+                        'The API doesn’t share information about the people who register.',
                     ],
                 },
                 {

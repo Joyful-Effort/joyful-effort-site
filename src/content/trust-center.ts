@@ -511,6 +511,13 @@ export const trustCenter = {
                         'What they can see while testing Joyma’s sign-in, account and server security',
                     location: 'Spain (EU)',
                 },
+                {
+                    name: 'Xero',
+                    purpose:
+                        'Planned: invoicing centers for their use of Joyma, once we start charging',
+                    information: 'Each center’s billing contact details and invoices',
+                    location: 'United States',
+                },
             ] satisfies TrustProvider[],
             separateHeading: 'Separate from our providers',
             separate: [

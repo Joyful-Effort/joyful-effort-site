@@ -274,8 +274,10 @@ export const trustCenter = {
             ],
         },
         {
-            // Kept deliberately minimal for now: only facts already stated elsewhere on this page.
-            // Add the technical detail (integration options, API docs, environments, etc.) as it's confirmed.
+            // API copy describes the approach agreed in the 26 Nov 2026 "Joyma API" meeting and what the
+            // API code on joyma `development` exposes. The API is still being reworked, so keep this at the
+            // level of approach: no endpoint list, rate-limit figures, timelines or change-notice period
+            // until they're agreed. Add the widget, WordPress plugin and single sign-on only once decided.
             id: 'developers-and-website-administrators',
             label: 'Developers & website admins',
             heading: 'For the people who look after your center’s website',
@@ -284,15 +286,38 @@ export const trustCenter = {
             ],
             questions: [
                 {
-                    question: 'Working with Joyma on your center’s website',
+                    question: 'How will our website connect to Joyma?',
                     answer: [
-                        'We’re preparing technical guidance for developers and website administrators who work with Joyma. Joyma is still in development, so we’ll publish details here once they’re settled, rather than describe anything that may change.',
-                        'If you’re working on a center’s website now, get in touch and we’ll share what’s available and answer your questions directly.',
+                        'Joyma is in development, and so is the way center websites connect to it. This is the approach we’re building:',
+                        '<strong>Your events on your website.</strong> Your website can show your center’s events using information it takes from Joyma through the Joyma API.',
+                        '<strong>Booking and payment on Joyma.</strong> When someone books, they complete their booking and payment on Joyma, then return to a thank-you page on your website. Memberships work the same way.',
+                        '<strong>Accounts stay in Joyma.</strong> People’s accounts are held in Joyma, so a “members login” link on your website takes them to Joyma to sign in.',
                     ],
                     links: [
                         {
                             label: 'Contact us about your website',
                             href: mailto('Developer and website question'),
+                        },
+                    ],
+                },
+                {
+                    question: 'What information does the Joyma API share?',
+                    answer: [
+                        'The API shares information about your center’s activities: events, sessions and dates, booking options, teachers, venues, categories, tags and levels. It includes events you haven’t published yet, so your website decides what to show.',
+                        'The API doesn’t share information about the people who register.',
+                    ],
+                },
+                {
+                    question: 'Access, testing and documentation',
+                    answer: [
+                        '<strong>Your center’s own key.</strong> Access to the API uses a key issued for your center, which can be revoked if it’s no longer needed. Keep the key on your website’s server, not in pages people can view. Use of the API is rate-limited to keep the service reliable for every center.',
+                        '<strong>Testing before you go live.</strong> You build and test against a test copy of Joyma, with Stripe in test mode, so no real money moves and your center’s live Stripe account isn’t touched.',
+                        '<strong>Documentation.</strong> We share API documentation directly with the developers working on a center’s website. Ask us and we’ll send what’s available.',
+                    ],
+                    links: [
+                        {
+                            label: 'Request the API documentation',
+                            href: mailto('Joyma API documentation request'),
                         },
                     ],
                 },

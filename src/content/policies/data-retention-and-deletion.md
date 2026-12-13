@@ -24,20 +24,24 @@ Responsibility follows who decides how information is used. Each center controls
 | --- | --- | --- |
 | Center records (registrations, attendance, courses, memberships, payment records) | The center | While the center uses Joyma, unless the center deletes it sooner; then as below |
 | Center records after a center leaves | The center, then us | Export window of 90 days, including one assisted export delivered within 10 business days of a request and at least 30 days to check it; then deleted within 30 days, except what we must legally keep |
-| Practitioner Joyma account (name, email, profile, settings) | Joyful Effort | Until the practitioner deletes it from their settings, or after 3 years with no sign-in, when we email them and delete it 30 days later |
-| Sign-in records (IP address, browser) | Joyful Effort | 12 months |
-| Server logs | Joyful Effort | 30 days |
+| Practitioner Joyma account (name, email, profile, settings) | Joyful Effort | Until the practitioner closes it from their settings, then deleted within 30 days. Accounts with no meaningful activity for 24 months are reviewed manually |
+| Server and security logs, including sign-in records (IP address, browser) | Joyful Effort | 30 days |
+| Application activity log | Joyful Effort | 365 days |
+| Debugging records | Joyful Effort | 7 days |
+| Optional analytics, only with consent | Joyful Effort | 30 days |
+| Cookie choice | Joyful Effort | 6 months, stored in the browser |
 | Email delivery logs, and Joyma's own copies of the emails it sends | Joyful Effort | Joyma's copies for 12 months; delivery logs for our email delivery provider's standard period |
 | Backups | Joyful Effort | Up to 2 years, after which deleted data is gone from backups too |
 | Emails and requests sent to Joyful Effort | Joyful Effort | 2 years after the matter closes |
 | Security incident records | Joyful Effort | At least 5 years |
+| Contract and acceptance evidence | Joyful Effort | 6 years |
 | Company finance and tax records | Joyful Effort | 7 years after we file the tax return they relate to, the longest period US federal and Virginia tax rules usually require (see our Anti-Money Laundering Policy) |
 
 ## Deletion in practice
 
 ### When a center leaves Joyma
 
-The center has time to export its records before its account closes. We then delete the center's information from Joyma, and from backups as they expire, except anything we are legally required to keep. We confirm in writing when deletion is complete, and when the remaining backups have expired.
+The center has time to export its records before its account closes. We then delete the center's information from Joyma, and from backups as they expire, except anything we are legally required to keep. We confirm in writing when deletion is complete, and give the date by which the last backup copies will be overwritten.
 
 ### When a practitioner deletes their account
 
@@ -45,7 +49,7 @@ Practitioners can delete their own Joyma account from their settings. This remov
 
 ### Backups
 
-Deleted information can remain in encrypted backups until they expire, which takes up to two years. Backups are not used to restore deleted information except to recover from an incident, and any deletions are reapplied before restored information is used again.
+Deleted information can remain in encrypted backups until they expire, which takes up to two years. Backups are not used to restore deleted information except to recover from an incident, and any deletions are reapplied before restored information is used again. Full restores use only backups up to 30 days old.
 
 ### Legal holds
 

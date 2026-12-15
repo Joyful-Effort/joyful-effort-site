@@ -44,7 +44,7 @@ Having a connection with a center is common and welcome in our work. What matter
 
 ### Partner companies
 
-Joyful Effort brings together Mindful Design and MetaProvide, and MetaProvide builds and runs Joyma for us. Because the people involved may have interests in both, work between Joyful Effort and these companies is agreed in writing and approved by a member of Joyful Effort's leadership who has no interest in that company, and recorded in the conflicts register.
+Joyful Effort brings together Mindful Design and MetaProvide. MetaProvide builds and runs Joyma for us, and Mindful Design works with us on design and communications and has no access to Joyma's production data or to center or practitioner information. Because the people involved may have interests in both, work between Joyful Effort and these companies is agreed in writing and approved by a member of Joyful Effort's leadership who has no interest in that company, and recorded in the conflicts register.
 
 ## Funders and donations
 

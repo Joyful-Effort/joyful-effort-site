@@ -46,7 +46,7 @@ We offer Joyma and the discovery network on the same basis to centers of every t
 
 ## Raising a concern
 
-Anyone who experiences or sees discrimination or harassment connected with Joyful Effort can raise it with Lauren, our main contact, or with Paul, in person or in writing. Concerns are handled confidentially, as far as possible, and promptly, under our [whistleblowing and complaints policy](/trust-center/policies/whistleblowing-and-complaints). We will not tolerate retaliation against anyone who raises a concern in good faith.
+Anyone who experiences or sees discrimination or harassment connected with Joyful Effort can raise it with Lauren, our main contact, in person or in writing. If the concern involves Lauren, raise it with João instead. Concerns are handled confidentially, as far as possible, and promptly, under our [whistleblowing and complaints policy](/trust-center/policies/whistleblowing-and-complaints). We will not tolerate retaliation against anyone who raises a concern in good faith.
 
 Breaches of this policy may lead to disciplinary action or, for contractors and suppliers, the end of the working relationship.
 

@@ -33,7 +33,7 @@ Responsibility follows who decides how information is used. Each center controls
 | Email delivery logs, and Joyma's own copies of the emails it sends | Joyful Effort | Joyma's copies for 12 months; delivery logs for our email delivery provider's standard period |
 | Backups | Joyful Effort | Up to 2 years, after which deleted data is gone from backups too |
 | Emails and requests sent to Joyful Effort | Joyful Effort | 2 years after the matter closes |
-| Security incident records | Joyful Effort | At least 5 years |
+| Security incident records | Joyful Effort | 12 months after the incident closes, unless a legal obligation or claim needs longer |
 | Contract and acceptance evidence | Joyful Effort | 6 years |
 | Company finance and tax records | Joyful Effort | 7 years after we file the tax return they relate to, the longest period US federal and Virginia tax rules usually require (see our Anti-Money Laundering Policy) |
 
@@ -41,7 +41,7 @@ Responsibility follows who decides how information is used. Each center controls
 
 ### When a center leaves Joyma
 
-The center has time to export its records before its account closes. We then delete the center's information from Joyma, and from backups as they expire, except anything we are legally required to keep. We confirm in writing when deletion is complete, and give the date by which the last backup copies will be overwritten.
+The center has time to export its records before its account closes. We then delete the center's information from Joyma, except what we must keep by law: our invoices to the center, kept with our finance and tax records; our contract and acceptance evidence, kept for 6 years; and copies in backups until those backups expire. We confirm in writing when deletion is complete, and give the date by which the last backup copies will be overwritten.
 
 ### When a practitioner deletes their account
 

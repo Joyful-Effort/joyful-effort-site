@@ -44,7 +44,7 @@ Personal grievances about your own work are handled separately, through a privat
 ### How to raise it
 
 1. Tell the policy owner, Lauren, in person or in writing.
-2. If the concern involves the policy owner, or you are not comfortable raising it with them, go to Paul instead.
+2. If the concern involves the policy owner, or you are not comfortable raising it with them, go to João instead. If the concern involves a center we work with, or someone who also holds a role at one, only Lauren or João handle it, and anyone with a role at that center steps out.
 3. You can raise a concern confidentially. We also accept anonymous concerns, though they can be harder to look into.
 4. If you believe the concern has not been dealt with properly, you may also contact the relevant authority, such as a data protection regulator.
 

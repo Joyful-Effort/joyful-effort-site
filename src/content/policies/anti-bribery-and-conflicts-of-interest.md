@@ -11,7 +11,7 @@ This policy makes sure decisions at Joyful Effort, LLC are made honestly and in 
 
 ## Our stance on bribery
 
-We never offer, give, ask for or accept a bribe, directly or through anyone else. A bribe is anything of value (money, gifts, favors, hospitality, discounts) given to improperly influence a decision. This includes small "facilitation" payments to speed up routine processes. We would rather lose a contract or face a delay than act against this policy.
+We never offer, give, ask for or accept a bribe, directly or through anyone else. A bribe is anything of value (money, gifts, favors, hospitality, discounts) given to improperly influence a decision. This includes small "facilitation" payments to speed up routine processes. We would rather lose a contract or face a delay than act against this policy. Joyful Effort is based in Virginia and follows US anti-bribery laws. Where our work involves the UK, including UK centers, we also follow the UK Bribery Act 2010.
 
 ## Gifts, hospitality and offerings
 
@@ -36,8 +36,9 @@ A conflict of interest may arise when personal interests, relationships or other
 What we do:
 
 1. Declare any actual or possible conflict to the policy owner, Lauren, as soon as it arises, and when joining.
-2. Record it in the conflicts register.
+2. Record it in the conflicts register, including any role someone also holds at a center we work with.
 3. Step back from the related decision where needed; someone else decides.
+4. Review the conflicts register at least once a year, and whenever someone's roles change, including anyone who also holds a role at a center we work with.
 
 Having a connection with a center is common and welcome in our work. What matters is that it is declared and handled openly.
 

@@ -31,7 +31,7 @@ Responsibility follows who decides how information is used. Each center controls
 | Email delivery logs, and Joyma's own copies of the emails it sends | Joyful Effort | Joyma's copies for 12 months; delivery logs for our email delivery provider's standard period |
 | Application activity log | Joyful Effort | 365 days |
 | Debugging records | Joyful Effort | 7 days |
-| Optional analytics | Joyful Effort | 30 days |
+| Optional analytics, only with consent | Joyful Effort | 30 days |
 | Cookie choice | Joyful Effort | 6 months, stored in the visitor's own browser |
 | Contract and acceptance evidence (agreements with centers and records of terms accepted) | Joyful Effort | 6 years |
 | Backups | Joyful Effort | Up to 2 years, after which deleted data is gone from backups too |

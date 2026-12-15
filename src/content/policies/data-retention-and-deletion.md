@@ -2,6 +2,7 @@
 title: Data Retention and Deletion Policy
 description: How long we keep information, and how we delete it.
 created: Created November 2026
+version: "Version 1.0, 15 December 2026. Approval by Lauren Ross: pending."
 nextReview: Next review November 2027
 ---
 

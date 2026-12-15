@@ -2,6 +2,7 @@
 title: Whistleblowing and Complaints Policy
 description: How to raise a complaint or a concern about wrongdoing, and how we respond.
 created: Created November 2026
+version: "Version 1.0, 15 December 2026. Approval by Lauren Ross: pending."
 nextReview: Next review November 2027
 ---
 

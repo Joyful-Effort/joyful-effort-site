@@ -2,6 +2,7 @@
 title: Safeguarding Statement
 description: How we help protect children and adults at risk, and how our role differs from each center's.
 created: Created November 2026
+version: "Version 1.0, 15 December 2026. Approval by Lauren Ross: pending."
 nextReview: Next review November 2027
 ---
 

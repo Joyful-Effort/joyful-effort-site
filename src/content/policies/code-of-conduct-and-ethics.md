@@ -2,6 +2,7 @@
 title: Code of Conduct and Ethics
 description: The values and standards we expect of everyone who works for or with Joyful Effort.
 created: Created November 2026
+version: "Version 1.0, 15 December 2026. Approval by Lauren Ross: pending."
 nextReview: Next review November 2027
 ---
 

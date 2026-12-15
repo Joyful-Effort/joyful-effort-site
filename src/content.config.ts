@@ -14,6 +14,8 @@ const policies = defineCollection({
         description: z.string(),
         /** Shown at the foot of the page, exactly as written in the policy. */
         created: z.string(),
+        /** Version and approval line, shown directly after the created line. */
+        version: z.string(),
         nextReview: z.string(),
     }),
 });

@@ -2,6 +2,7 @@
 title: Safeguarding Statement
 description: How we help protect children and adults at risk, and how our role differs from each center's.
 created: Created November 2026
+version: "Version 1.0, 15 December 2026. Approval by Lauren Ross: pending."
 nextReview: Next review November 2027
 ---
 
@@ -43,7 +44,7 @@ Joyful Effort does not keep its own records about children. Joyma accounts are f
 
 ## Responding to a concern
 
-1. Anyone at Joyful Effort who becomes aware of a possible risk to a child or adult at risk tells the team the same day by emailing [legal@joyfuleffort.com](mailto:legal@joyfuleffort.com). Lauren is our main contact for safeguarding, and you can also tell Lauren or Paul directly.
+1. Anyone at Joyful Effort who becomes aware of a possible risk to a child or adult at risk tells the team the same day by emailing [legal@joyfuleffort.com](mailto:legal@joyfuleffort.com). Lauren is our main contact for safeguarding, and you can also tell Lauren directly, or João if the concern involves Lauren.
 2. We tell the relevant center's safeguarding contact promptly, sharing only what is needed.
 3. If someone is in immediate danger, we contact the emergency services first.
 4. We keep a confidential record of the concern and what we did, and support the center and any authorities as needed.

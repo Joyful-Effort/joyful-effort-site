@@ -2,6 +2,7 @@
 title: Accessibility Statement
 description: The accessibility standard we aim for, and how to tell us if something is hard to use.
 created: Created November 2026
+version: "Version 1.0, 15 December 2026. Approval by Lauren Ross: pending."
 nextReview: Next review November 2027
 ---
 

@@ -2,6 +2,7 @@
 title: Anti-Bribery and Conflicts of Interest Policy
 description: How we keep decisions honest, including gifts, offerings and conflicts of interest.
 created: Created November 2026
+version: "Version 1.0, 15 December 2026. Approval by Lauren Ross: pending."
 nextReview: Next review November 2027
 ---
 
@@ -11,7 +12,7 @@ This policy makes sure decisions at Joyful Effort, LLC are made honestly and in 
 
 ## Our stance on bribery
 
-We never offer, give, ask for or accept a bribe, directly or through anyone else. A bribe is anything of value (money, gifts, favors, hospitality, discounts) given to improperly influence a decision. This includes small "facilitation" payments to speed up routine processes. We would rather lose a contract or face a delay than act against this policy.
+We never offer, give, ask for or accept a bribe, directly or through anyone else. A bribe is anything of value (money, gifts, favors, hospitality, discounts) given to improperly influence a decision. This includes small "facilitation" payments to speed up routine processes. We would rather lose a contract or face a delay than act against this policy. Joyful Effort is based in Virginia and follows US anti-bribery laws. Where our work involves the UK, including UK centers, we also follow the UK Bribery Act 2010.
 
 ## Gifts, hospitality and offerings
 
@@ -36,14 +37,15 @@ A conflict of interest may arise when personal interests, relationships or other
 What we do:
 
 1. Declare any actual or possible conflict to the policy owner, Lauren, as soon as it arises, and when joining.
-2. Record it in the conflicts register.
+2. Record it in the conflicts register, including any role someone also holds at a center we work with.
 3. Step back from the related decision where needed; someone else decides.
+4. Review the conflicts register at least once a year, and whenever someone's roles change, including anyone who also holds a role at a center we work with.
 
 Having a connection with a center is common and welcome in our work. What matters is that it is declared and handled openly.
 
 ### Partner companies
 
-Joyful Effort brings together Mindful Design and MetaProvide, and MetaProvide builds and runs Joyma for us. Because the people involved may have interests in both, work between Joyful Effort and these companies is agreed in writing and approved by a member of Joyful Effort's leadership who has no interest in that company, and recorded in the conflicts register.
+Joyful Effort brings together Mindful Design and MetaProvide. MetaProvide builds and runs Joyma for us, and Mindful Design works with us on design and communications and has no access to Joyma's production data or to center or practitioner information. Because the people involved may have interests in both, work between Joyful Effort and these companies is agreed in writing and approved by a member of Joyful Effort's leadership who has no interest in that company, and recorded in the conflicts register.
 
 ## Funders and donations
 

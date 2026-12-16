@@ -2,6 +2,7 @@
 title: Code of Conduct and Ethics
 description: The values and standards we expect of everyone who works for or with Joyful Effort.
 created: Created November 2026
+version: "Version 1.0, 15 December 2026. Approval by Lauren Ross: pending."
 nextReview: Next review November 2027
 ---
 
@@ -72,6 +73,6 @@ Our work grows out of the Buddhist tradition, and two of its teachings guide how
 
 ## If something goes wrong
 
-If you are unsure what to do, ask Lauren, our main contact, or Paul. If you see something that breaks this code, raise it under our [whistleblowing and complaints policy](/trust-center/policies/whistleblowing-and-complaints); people who raise concerns in good faith will be protected. Breaches may lead to disciplinary action or the end of a contract.
+If you are unsure what to do, ask Lauren, our main contact. If you see something that breaks this code, raise it under our [whistleblowing and complaints policy](/trust-center/policies/whistleblowing-and-complaints); people who raise concerns in good faith will be protected. Breaches may lead to disciplinary action or the end of a contract.
 
-Everyone working with Joyful Effort is asked to read and confirm this code when they start, and again when it changes, and we keep a record of who confirmed and when. It is reviewed once a year.
+Everyone working on Joyma, at Joyful Effort, MetaProvide or Mindful Design or as a contractor, reads and confirms this code and our policies before they start work or are given access to any of our systems, and again whenever they change. Lauren keeps a register of who confirmed, which versions and when. This code is reviewed once a year.

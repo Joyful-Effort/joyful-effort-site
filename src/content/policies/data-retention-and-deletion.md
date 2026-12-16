@@ -2,6 +2,7 @@
 title: Data Retention and Deletion Policy
 description: How long we keep information, and how we delete it.
 created: Created November 2026
+version: "Version 1.0, 15 December 2026. Approval by Lauren Ross: pending."
 nextReview: Next review November 2027
 ---
 
@@ -24,24 +25,25 @@ Responsibility follows who decides how information is used. Each center controls
 | --- | --- | --- |
 | Center records (registrations, attendance, courses, memberships, payment records) | The center | While the center uses Joyma, unless the center deletes it sooner; then as below |
 | Center records after a center leaves | The center, then us | Export window of 90 days, including one assisted export delivered within 10 business days of a request and at least 30 days to check it; then deleted within 30 days, except what we must legally keep |
-| Practitioner Joyma account (name, email, profile, settings) | Joyful Effort | Until the practitioner closes it from their settings, then deleted within 30 days. Accounts with no meaningful activity for 24 months are reviewed manually |
-| Server and security logs, including sign-in records (IP address, browser) | Joyful Effort | 30 days |
+| Practitioner Joyma account (name, email, profile, settings) | Joyful Effort | Until the practitioner deletes it from their settings, then deleted within 30 days of closing. Our sign-in service (Zitadel) keeps an internal history of the account's creation and changes (name, email, hashed password) that it cannot yet delete; it cannot be used to sign in after closing, is not used for anything else, and we remove or de-identify it once Zitadel supports this. We review accounts manually after 24 months without meaningful activity |
+| Sign-in records (IP address, browser) | Joyful Effort | 30 days, with our server and security logs |
+| Server and security logs | Joyful Effort | 30 days |
+| Email delivery logs, and Joyma's own copies of the emails it sends | Joyful Effort | Joyma's copies for 12 months; delivery logs for our email delivery provider's standard period |
 | Application activity log | Joyful Effort | 365 days |
 | Debugging records | Joyful Effort | 7 days |
 | Optional analytics, only with consent | Joyful Effort | 30 days |
-| Cookie choice | Joyful Effort | 6 months, stored in the browser |
-| Email delivery logs, and Joyma's own copies of the emails it sends | Joyful Effort | Joyma's copies for 12 months; delivery logs for our email delivery provider's standard period |
+| Cookie choice | Joyful Effort | 6 months, stored in the visitor's own browser |
+| Contract and acceptance evidence (agreements with centers and records of terms accepted) | Joyful Effort | 6 years |
 | Backups | Joyful Effort | Up to 2 years, after which deleted data is gone from backups too |
 | Emails and requests sent to Joyful Effort | Joyful Effort | 2 years after the matter closes |
-| Security incident records | Joyful Effort | At least 5 years |
-| Contract and acceptance evidence | Joyful Effort | 6 years |
+| Security incident records | Joyful Effort | 12 months after the incident closes, unless a legal obligation or claim needs longer |
 | Company finance and tax records | Joyful Effort | 7 years after we file the tax return they relate to, the longest period US federal and Virginia tax rules usually require (see our Anti-Money Laundering Policy) |
 
 ## Deletion in practice
 
 ### When a center leaves Joyma
 
-The center has time to export its records before its account closes. We then delete the center's information from Joyma, and from backups as they expire, except anything we are legally required to keep. We confirm in writing when deletion is complete, and give the date by which the last backup copies will be overwritten.
+The center has time to export its records before its account closes. We then delete the center's information from Joyma, and from backups as they expire, except what we must keep by law: our invoices to the center, kept with our finance and tax records; our contract and acceptance evidence, kept for 6 years; and copies in backups until those backups expire. We confirm in writing when deletion is complete, including the date by which the last backup copies will be overwritten.
 
 ### When a practitioner deletes their account
 

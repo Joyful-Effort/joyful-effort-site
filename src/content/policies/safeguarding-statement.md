@@ -14,9 +14,9 @@ Joyful Effort, LLC is committed to protecting children and adults at risk from h
 
 |  | Joyful Effort | Each center |
 | --- | --- | --- |
-| **Activities and in-person contact** | No direct role | Responsible, under its own safeguarding policy |
-| **Information held in Joyma** | Keeps it secure and separate, handles it only to run Joyma | Decides what to collect and who on its team can see it |
-| **Concerns about a person at risk** | Passes on any concern we become aware of promptly | Leads the response under its own procedures and local law |
+| Activities and in-person contact | No direct role | Responsible, under its own safeguarding policy |
+| Information held in Joyma | Keeps it secure and separate, handles it only to run Joyma | Decides what to collect and who on its team can see it |
+| Concerns about a person at risk | Passes on any concern we become aware of promptly | Leads the response under its own procedures and local law |
 
 ## Scope
 

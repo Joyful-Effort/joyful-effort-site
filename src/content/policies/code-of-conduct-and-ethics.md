@@ -2,6 +2,7 @@
 title: Code of Conduct and Ethics
 description: The values and standards we expect of everyone who works for or with Joyful Effort.
 created: Created November 2026
+version: "Version 1.0, 15 December 2026. Approval by Lauren Ross: December 16, 2026."
 nextReview: Next review November 2027
 ---
 
@@ -18,7 +19,7 @@ These values are shared by Joyful Effort and Joyma. They guide how we act, make 
 | Dharma-centric | Serving centers and their communities is always the priority, ahead of growth or profit |
 | Made for longevity | We aim to be affordable, fair, transparent, ethical and sustainable, so centers can rely on us for the long term |
 | Skillful action in service | We bring expertise, care, excellence, diligence and commitment to our work, including how we look after centers' and practitioners' information |
-| Built from the inside | We work with and for centers and communities as partners, not customers, and we are receptive, collaborative and candid |
+| Built from the inside | We work with and for centers and communities as our partners, and we are receptive, collaborative and candid |
 | Proudly independent | We are funded by private individuals, with no venture capital funding and no shareholders |
 | Joyful Effort as an attitude | We bring a positive mindset and unwavering dedication to our mission |
 
@@ -45,7 +46,7 @@ Our work grows out of the Buddhist tradition, and two of its teachings guide how
 
 ### With centers and practitioners
 
-- We communicate warmly, calmly and plainly, without hype or pressure.
+- We communicate warmly, calmly and plainly.
 - We listen to what centers ask for and share our plans openly, being clear about what Joyma offers today and what is still in development. We share prices and dates once they are settled.
 - We respect the customs, teachers and lineages of each center, and hold all traditions with equal respect.
 - Our relationships with centers and teachers rest on trust, and we do not use them for personal gain.
@@ -55,7 +56,7 @@ Our work grows out of the Buddhist tradition, and two of its teachings guide how
 - We access center or practitioner information only when the work needs it, through our own accounts.
 - We use it only to run Joyma for the center it belongs to, or to run a practitioner's own Joyma account. We never sell it.
 - We report any suspected security issue or data incident as soon as we notice it to [security@joyfuleffort.com](mailto:security@joyfuleffort.com), as our Information Security and Incident Response Policy sets out.
-- We never put center or practitioner information into AI tools we have not approved, and never use it to train AI models, in line with our published commitment.
+- We never put center or practitioner information into AI tools or services unless the center has given its prior written approval, and never use it to train AI models. AI coding tools are used only on Joyma's source code, never with personal information.
 
 ### With money and gifts
 
@@ -72,6 +73,6 @@ Our work grows out of the Buddhist tradition, and two of its teachings guide how
 
 ## If something goes wrong
 
-If you are unsure what to do, ask Lauren, our main contact, or Paul. If you see something that breaks this code, raise it under our [whistleblowing and complaints policy](/trust-center/policies/whistleblowing-and-complaints); people who raise concerns in good faith will be protected. Breaches may lead to disciplinary action or the end of a contract.
+If you are unsure what to do, ask Lauren, our main contact. If you see something that breaks this code, raise it under our [whistleblowing and complaints policy](/trust-center/policies/whistleblowing-and-complaints); people who raise concerns in good faith will be protected. Breaches may lead to disciplinary action or the end of a contract.
 
-Everyone working with Joyful Effort is asked to read and confirm this code when they start, and again when it changes, and we keep a record of who confirmed and when. It is reviewed once a year.
+Everyone working on Joyma, at Joyful Effort, MetaProvide or Mindful Design or as a contractor, reads and confirms this code and our policies before they start work or are given access to any of our systems, and again whenever they change. Lauren keeps a register of who confirmed, which versions and when. This code is reviewed once a year.

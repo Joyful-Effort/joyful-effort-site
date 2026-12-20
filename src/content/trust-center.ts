@@ -1,8 +1,11 @@
 /**
  * Trust Center copy — Paul's draft (JE_Website_05_Trust_Centre, 22 Oct 2026), with every answer
- * fact-checked and agreed item by item in lotus `docs/Knowledge/trust-center/Trust-Center-TODO.md`
- * (27–28 Oct 2026). Update that file and this one together: the page makes factual claims about
- * hosting, providers, security and certification that must stay true.
+ * fact-checked item by item in the Trust Center checklist, now in joyma-core
+ * `03-security-privacy-and-trust/trust-center/trust-center-todo.md` (owner: João, from 20 Dec 2026).
+ * Checked against the final legal documents and approved policies on 20 Dec 2026 (joyma-core
+ * `03-security-privacy-and-trust/legal/` and `policies/`). Update the checklist and this file
+ * together: the page makes factual claims about hosting, providers, security and certification
+ * that must stay true, and must not promise more than those documents.
  */
 import { legalEmail, mailto, routes, type SiteLink, securityEmail } from './site';
 
@@ -43,7 +46,7 @@ export interface TrustProvider {
 }
 
 const legalReview =
-    'We’re finalizing our legal documents with our lawyers. This page reflects how Joyma works today and how we intend to handle your information, but some details may change as that review completes. We’ll update this page when it does.';
+    'Our legal documents have been reviewed by our lawyers and are being agreed with our first centers. We’ll publish the Privacy Policy and the terms for practitioners when Joyma launches; centers can request the Center Terms and Data Processing Agreement now. This page explains them in plain language. Where it differs from those documents, the documents apply.';
 
 const certificateSearch = 'https://iasme.co.uk/cyber-essentials/ncsc-certificate-search/';
 
@@ -67,8 +70,7 @@ const sharedDocuments =
 
 const comingDocuments = `Regional documents will appear here as Joyma becomes available to centers in this region. ${sharedDocuments}`;
 
-const dpaInReview =
-    'Center Data Processing Agreement — in final review, available on request once approved.';
+const dpaOnRequest = 'Center Data Processing Agreement — available on request.';
 
 export const trustCenter = {
     heading: 'Trust Center',
@@ -78,7 +80,7 @@ export const trustCenter = {
         paragraphs: [
             'Choosing software means entrusting it with part of your center’s everyday work—and the information your community shares with you. Here you can explore Joyful Effort’s approach to security, privacy and reliable service, and find the information your team needs to assess Joyma.',
         ],
-        lastUpdated: 'Last updated December 4, 2026',
+        lastUpdated: 'Last updated December 20, 2026',
         notice: legalReview,
     },
     sections: [
@@ -93,9 +95,10 @@ export const trustCenter = {
                 {
                     question: 'How will our accounts and information be protected?',
                     answer: [
-                        '<strong>Signing in.</strong> Joyma accounts run on our own identity system, not a third-party login service. People can sign in with a password, a passkey, or their Google or Apple account, and anyone can add two-factor authentication with an authenticator app. Passwords must be at least 12 characters and are checked against lists of known breached passwords. Accounts lock after repeated failed attempts.',
+                        '<strong>Signing in.</strong> Joyma accounts run on our own identity system, not a third-party login service. People can sign in with a password, a passkey, or their Google or Apple account, and anyone can add two-factor authentication with an authenticator app. Passwords must be at least 12 characters and are checked against lists of known breached passwords. Accounts lock after repeated failed attempts. From launch, everyone who uses a center’s admin panel must also sign in with a second factor (an authenticator app or a passkey), including people who sign in with Google or Apple.',
                         '<strong>Your center’s information stays separate.</strong> Every center’s records are kept apart at the data level, not just hidden in the screens, so one center can never see another’s information. Inside your center, you decide what each staff role can see and do.',
-                        '<strong>Protecting information.</strong> All connections to Joyma are encrypted. Card details are entered directly with Stripe and never reach our systems. Only named members of our technical team can access the servers, through individual, key-protected accounts. We’re also adding a log of the changes staff make in Joyma, so centers can see who did what.',
+                        '<strong>Protecting information.</strong> All connections to Joyma are encrypted. Card details are entered directly with Stripe and never reach our systems. Only named members of our technical team can access the servers, through individual, key-protected accounts; by March 31, 2027, that access will also need a hardware-backed key or a second factor. Joyma keeps a log of the changes staff make, so centers can see who did what; each center’s log is visible only to its own staff. From launch, log entries are deleted after 365 days.',
+                        '<strong>Our own administrators.</strong> From launch, the people who run Joyma for Joyful Effort can’t open a center’s admin panel or see its records. Only your center’s own staff can.',
                         '<strong>What your center looks after.</strong> You decide who on your team has access and with which role, remove people who leave, and encourage staff to turn on two-factor authentication. We look after the platform, the servers and the security of the service.',
                     ],
                 },
@@ -115,10 +118,10 @@ export const trustCenter = {
                     question: 'What happens if the service is interrupted?',
                     answer: [
                         '<strong>We watch the service.</strong> Joyma’s servers are monitored, and our technical team is alerted when something stops working.',
-                        '<strong>Backups we’ve tested.</strong> Joyma’s database, uploaded files and sign-in system are backed up every night. Backups are encrypted and kept in the EU, separately from the live servers. In November 2026 we restored the whole service from backup onto a new server to prove it works, and we repeat that test every quarter.',
-                        '<strong>Keeping you informed.</strong> If Joyma is interrupted, we’ll email your center’s administrators and keep you updated until it’s resolved. We give advance notice of planned maintenance.',
+                        '<strong>Backups we’ve tested.</strong> Joyma’s database, uploaded files and sign-in system are backed up every night. Backups are encrypted and kept in the EU (Germany), separately from the live servers: daily copies for 30 days, monthly copies for six months and yearly copies for two years. In November 2026 we restored the whole service from backup onto a new server to prove it works, and we repeat that test every quarter.',
+                        '<strong>Keeping you informed.</strong> If Joyma is interrupted, we’ll email your center’s administrators and keep you updated until it’s resolved. We give at least 48 hours’ notice of planned maintenance.',
                         '<strong>Your records are always yours.</strong> Your center can export its records at any time. If Joyma ever closes, we’ll give you advance notice and time to take your data with you.',
-                        '<strong>Our commitments.</strong> Availability, support response times and recovery targets will be set out in the terms for centers, which are in legal review.',
+                        '<strong>Our commitments.</strong> We aim for 99% monthly availability for registration and center administration. Support runs Monday to Friday, 09:00–18:00 Central European Time, and from launch, critical security alerts outside those hours go to a named person. The Center Terms set out the details.',
                     ],
                 },
                 {
@@ -126,7 +129,7 @@ export const trustCenter = {
                     answer: [
                         `<strong>Reporting a concern.</strong> If you think you’ve found a security problem in Joyma, email <a href="mailto:${securityEmail}" class="underline underline-offset-4">${securityEmail}</a>. We’ll acknowledge your report within two working days, keep you updated while we look into it, and tell you when it’s fixed. Please don’t access or change other people’s information while testing. We don’t run a paid bug bounty, but we’re grateful for every report.`,
                         '<strong>How we respond.</strong> We assess each report, fix the most serious issues first, and check the fix before closing it. We apply critical security updates to our servers and the software Joyma depends on within 14 days, and we have Joyma reviewed by independent security specialists.',
-                        '<strong>If your center’s information is affected.</strong> We’ll tell your center’s administrators without undue delay, explain what happened and what we’re doing about it, and help you with any notifications you need to make. Our data processing agreement sets out the details.',
+                        '<strong>If your center’s information is affected.</strong> We’ll tell your center’s administrators without undue delay, and within 48 hours where we reasonably can, explain what happened and what we’re doing about it, and help you with any notifications you need to make. Our data processing agreement sets out the details.',
                     ],
                 },
             ],
@@ -143,11 +146,11 @@ export const trustCenter = {
                 {
                     question: 'What information will Joyma collect and why?',
                     answer: [
-                        '<strong>Your Joyma account.</strong> To create an account we need your name and email. You can add a profile picture and choose your language and time zone. We keep records of sign-ins, including IP address and browser, to protect your account. Your password is held only by our sign-in system.',
+                        '<strong>Your Joyma account.</strong> To create an account we need your name and email. You can add a profile picture and choose your language and time zone. We keep records of sign-ins, including IP address and browser, for 30 days to protect your account. Your password is held only by our sign-in system. Joyma accounts are for adults aged 18 and over.',
                         '<strong>When you join activities at a center.</strong> Your center sees the details it needs to welcome you: your name and contact details, the events, courses or memberships you sign up for, whether you attend online or in person, seating preferences, and what you’ve paid. Phone number, date of birth, gender and address are optional, and only shared with the center you register with. You can also register family members or others.',
                         '<strong>Payments.</strong> Card details are entered directly with Stripe and never reach Joyma. If you choose to save a card, it’s saved by Stripe in your center’s Stripe account. Joyma only shows which card it is, such as “Visa ending 4242”, so you can pick it next time.',
                         '<strong>Information that needs extra care.</strong> Taking part in a Buddhist center’s activities can reveal something about your beliefs. We treat it as sensitive information: each center’s records are kept separate, and centers can’t see each other’s records. Joyma doesn’t ask for health or dietary information.',
-                        '<strong>Analytics, only with your consent.</strong> If you accept analytics cookies, we use PostHog to see which pages and features are used, so we can improve Joyma. It receives a random ID rather than your name, email or phone number, and doesn’t record what you type into forms. Google Tag Manager, which loads PostHog, runs on every page and receives your IP address and browser details, but sets no cookies and collects no analytics data.',
+                        '<strong>Analytics, only with your consent.</strong> If you accept analytics, we use PostHog to see which pages and features are used, so we can improve Joyma. It receives a pseudonymous ID rather than your name, email or phone number, doesn’t record what you type into forms, and doesn’t show which centers a practitioner uses. Google Tag Manager, which loads PostHog, also loads only after you accept, and receives your IP address and browser details. You can change your choice at any time under “Privacy choices”; if you withdraw, we delete the analytics linked to your browser.',
                         '<strong>What we don’t do.</strong> We don’t sell your information or show you ads.',
                     ],
                 },
@@ -156,10 +159,10 @@ export const trustCenter = {
                     answer: [
                         'Responsibility follows who decides how the information is used.',
                         '<strong>Your center</strong> is responsible for the information it gathers for its own activities: registrations, attendance, courses, memberships and payments. Joyful Effort handles that information only to run Joyma for you, under a data processing agreement. You can export your registrations at any time, and ask us for anything else.',
-                        '<strong>Joyful Effort</strong> is responsible for each practitioner’s Joyma account, which they keep across every center they visit, and for keeping the platform secure. Our privacy notice explains that use. Centers can’t see each other’s records, and we use your center’s records only to run Joyma for you.',
+                        '<strong>Joyful Effort</strong> is responsible for each practitioner’s Joyma account, which they keep across every center they visit, and for keeping the platform secure. Our Privacy Policy explains that use. Centers can’t see each other’s records, and we use your center’s records only to run Joyma for you.',
                         '<strong>Card payments</strong> are handled by Stripe, through your center’s own Stripe account and under Stripe’s own terms.',
                         '<strong>Service providers</strong> help us run Joyma, such as hosting and email delivery. Each one handles only what its service needs.',
-                        'Our privacy notice and data processing agreement are in legal review. Centers can request the data processing agreement once it’s approved.',
+                        'Centers can request our Center Terms and data processing agreement. We’ll publish the Privacy Policy when Joyma launches.',
                     ],
                     links: [
                         { label: 'See our service providers', href: routes.trustCenterProviders },
@@ -173,15 +176,15 @@ export const trustCenter = {
                     question: 'Can we access, export or delete our data?',
                     answer: [
                         '<strong>Exporting your center’s records.</strong> Your staff can export registrations, with each participant’s details and attendance, from Joyma at any time. If you need anything else, such as membership or payment records, ask us and we’ll provide it.',
-                        '<strong>If your center leaves Joyma.</strong> You’ll have time to export your records before your account closes, and we’ll then delete your center’s information, except anything we’re legally required to keep. The exact periods will be set out in the terms for centers, which are in legal review.',
-                        '<strong>Practitioners’ own accounts.</strong> Anyone can see their details and registrations in their Joyma account, and can delete their account themselves from their settings. Deleting an account doesn’t delete the records a center keeps about its own activities, such as past registrations; those are the center’s to manage. To get a copy of their information or ask for anything else, practitioners can contact the center or us.',
+                        '<strong>If your center leaves Joyma.</strong> You have 90 days after your agreement ends to retrieve your records, including one export we prepare for you within 10 business days of your request. We then delete your center’s information within 30 days, and from backups as they expire, except what we must keep by law, such as our invoices to your center.',
+                        '<strong>Practitioners’ own accounts.</strong> Anyone can see their details and registrations in their Joyma account, and can delete their account themselves from their settings; we then delete it within 30 days. From launch, if an account has had no activity for 24 months, we email a reminder and close it 30 days later if there’s no reply. Deleting an account doesn’t delete the records a center keeps about its own activities, such as past registrations; those are the center’s to manage. To get a copy of their information or ask for anything else, practitioners can contact the center or us.',
                     ],
                 },
                 {
                     question: 'Which partners can access information?',
                     answer: [
-                        'Joyma uses a small number of service providers. We run the database, file storage, search and sign-in ourselves, so fewer companies handle your information. Each provider handles only what its service needs, and we’re finalizing data processing agreements with each of them.',
-                        '<strong>Changes.</strong> We’ll tell centers before we add or replace a provider that handles their information, so you have time to raise concerns.',
+                        'Joyma uses a small number of service providers. We run the database, file storage, search and sign-in ourselves, so fewer companies handle your information. Each provider handles only what its service needs, under data processing terms with us. Where a provider is outside the UK and EU, we use the safeguards the law requires, such as the EU–US Data Privacy Framework or the EU Standard Contractual Clauses.',
+                        '<strong>Changes.</strong> We’ll tell centers before we add or replace a provider that handles their information. Your center can object within 30 days, as set out in our data processing agreement.',
                     ],
                     links: [
                         { label: 'See our service providers', href: routes.trustCenterProviders },
@@ -209,8 +212,8 @@ export const trustCenter = {
                 {
                     question: 'Privacy notices & data processing terms',
                     answer: [
-                        '<strong>Joyma Privacy Notice.</strong> How Joyful Effort handles practitioners’ Joyma accounts. <em>In legal review.</em>',
-                        '<strong>Center Data Processing Agreement.</strong> How Joyful Effort handles the information your center collects, on your behalf. <em>In final review; available on request once approved.</em>',
+                        '<strong>Joyma Privacy Policy.</strong> How Joyful Effort handles practitioners’ Joyma accounts, analytics and cookies. <em>Published when Joyma launches.</em>',
+                        '<strong>Center Data Processing Agreement.</strong> How Joyful Effort handles the information your center collects, on your behalf, including our security measures and service providers. <em>Available on request.</em>',
                     ],
                     links: [
                         {
@@ -222,20 +225,20 @@ export const trustCenter = {
                 {
                     question: 'Terms and Conditions',
                     answer: [
-                        '<strong>Terms for practitioners.</strong> Using a Joyma account to find and join activities at participating centers. <em>In legal review.</em>',
-                        '<strong>Terms for centers.</strong> The agreement between your center and Joyful Effort for using Joyma. <em>In final review; available on request once approved.</em>',
+                        '<strong>Terms for practitioners.</strong> Using a Joyma account to find and join activities at participating centers. <em>Published when Joyma launches.</em>',
+                        '<strong>Center Terms.</strong> The agreement between your center and Joyful Effort for using Joyma. <em>Available on request.</em>',
                     ],
                     links: [
                         {
-                            label: 'Request the terms for centers',
-                            href: mailto('Terms for centers', legalEmail),
+                            label: 'Request the Center Terms',
+                            href: mailto('Center Terms', legalEmail),
                         },
                     ],
                 },
                 {
                     question: 'Security & service policies',
                     answer: [
-                        'We describe our security measures in plain language on this page. Centers assessing Joyma can request our security measures document, a summary of our latest independent security review, and answers to their security questionnaire. Detailed reports are shared under a confidentiality agreement.',
+                        'We describe our security measures in plain language on this page, and our written security, incident response and business continuity policies were approved in December 2026. Centers assessing Joyma can request our security measures document, a summary of our latest independent security review, and answers to their security questionnaire. Detailed reports are shared under a confidentiality agreement.',
                     ],
                     links: [
                         {
@@ -369,10 +372,10 @@ export const trustCenter = {
                 paragraphs: [
                     '<strong>Law.</strong> For centers in the UK, Joyma is designed to support your obligations under UK GDPR and the Data Protection Act 2018. Your center remains the controller for its own records, and Joyful Effort processes them for you under our data processing agreement.',
                     '<strong>Where your data is.</strong> Your center’s information is stored in the European Union (Finland). The UK recognizes the EU as providing adequate protection, so no extra safeguards are needed for storage there.',
-                    '<strong>Access from outside the UK and EU.</strong> Joyful Effort is based in the United States, and some of our providers operate outside the UK and EU. Our technical team works from the EU. Where your information can be accessed from outside the UK and EU, we’re putting the transfer safeguards UK law requires in place with our lawyers, such as the UK International Data Transfer Agreement.',
+                    '<strong>Access from outside the UK and EU.</strong> Joyful Effort is based in the United States, and some of our providers operate outside the UK and EU. Our technical team works from the EU. Where your information can be accessed from outside the UK and EU, we use the transfer safeguards UK law requires: the UK International Data Transfer Agreement for your center’s records, and the Data Privacy Framework’s UK Extension or the UK Addendum to the Standard Contractual Clauses for our providers.',
                 ],
                 certification: cyberEssentials,
-                documents: `Center Data Processing Agreement, including UK transfer terms — in final review, available on request once approved. Cyber Essentials certificate — verify under Policies & assurance. ${sharedDocuments}`,
+                documents: `Center Data Processing Agreement, including UK transfer terms — available on request. Cyber Essentials certificate — verify under Policies & assurance. ${sharedDocuments}`,
             },
             {
                 id: 'eu',
@@ -381,11 +384,11 @@ export const trustCenter = {
                 paragraphs: [
                     '<strong>Law.</strong> For centers in the EU and EEA, Joyma is designed to support your obligations under the GDPR and your country’s data protection law. Your center remains the controller for its own records, and Joyful Effort processes them for you under our data processing agreement.',
                     '<strong>Where your data is.</strong> Your center’s information is stored in the European Union (Finland), and our technical team works from within the EU.',
-                    '<strong>Access from outside the EU.</strong> Joyful Effort is based in the United States, and some of our providers operate outside the EU. Where your information can be accessed from there, we’re putting the safeguards the GDPR requires in place with our lawyers, such as the EU Standard Contractual Clauses.',
+                    '<strong>Access from outside the EU.</strong> Joyful Effort is based in the United States, and some of our providers operate outside the EU. Where your information can be accessed from there, we use the safeguards the GDPR requires, such as the EU–US Data Privacy Framework or the EU Standard Contractual Clauses.',
                     '<strong>Language.</strong> Joyma is available in English and French.',
                 ],
                 certification: cyberEssentials,
-                documents: `Center Data Processing Agreement, including EU transfer terms — in final review, available on request once approved. ${sharedDocuments}`,
+                documents: `Center Data Processing Agreement, including EU transfer terms — available on request. ${sharedDocuments}`,
             },
             {
                 id: 'us',
@@ -396,7 +399,7 @@ export const trustCenter = {
                     storedInEu,
                     '<strong>US privacy laws.</strong> Privacy law in the US varies by state. Joyma is designed to support centers’ obligations under applicable state privacy and breach notification laws; we’re confirming the details with our lawyers.',
                 ],
-                documents: `${dpaInReview} ${sharedDocuments}`,
+                documents: `${dpaOnRequest} ${sharedDocuments}`,
             },
             {
                 id: 'canada',
@@ -442,7 +445,7 @@ export const trustCenter = {
     },
     providers: {
         heading: 'Service providers',
-        lastUpdated: 'Last updated December 3, 2026',
+        lastUpdated: 'Last updated December 20, 2026',
         intro: [
             'These are the companies that can handle information, what they do for us and where. They’re listed in two parts: the providers that help run Joyma, and the tools our own team uses to run Joyful Effort.',
         ],
@@ -465,7 +468,7 @@ export const trustCenter = {
                     purpose:
                         'Hosts our servers (the app, database, files, search and sign-in system) and our encrypted backups',
                     information: 'Everything stored in Joyma',
-                    location: 'Helsinki, Finland (EU); backups in the EU',
+                    location: 'Helsinki, Finland (EU); backups in Falkenstein, Germany (EU)',
                 },
                 {
                     name: 'MetaProvide',
@@ -492,17 +495,17 @@ export const trustCenter = {
                     purpose:
                         'Product analytics, from launch: shows us which pages and features are used, so we can improve Joyma. Runs only after someone accepts analytics cookies',
                     information:
-                        'A random user ID, the center’s ID and name, and the pages and actions used. No names, email addresses or phone numbers; session replay is off and form inputs aren’t recorded',
-                    location: 'PostHog EU Cloud (EU)',
+                        'A pseudonymous or random ID, and the pages and actions used. No names, email addresses or phone numbers, nothing typed into forms, and nothing showing which centers a practitioner uses; session replay is off',
+                    location:
+                        'PostHog EU Cloud (Frankfurt, Germany); PostHog staff in the US may access it to provide support',
                 },
                 {
                     name: 'Google Tag Manager',
                     purpose:
-                        'Loads PostHog on Joyma’s pages, from launch. Sets no cookies and collects no analytics data itself',
-                    information:
-                        'IP address and browser details when a page loads, before any cookie choice',
+                        'Loads PostHog on Joyma’s pages, from launch, and only after someone accepts analytics. Sets no cookies and collects no analytics data itself',
+                    information: 'IP address and browser details when it loads',
                     location:
-                        'Google’s global network; transfer terms being confirmed with our lawyers',
+                        'Google LLC (United States) and other countries where Google operates, under Google’s data processing terms and the Data Privacy Framework',
                 },
                 {
                     name: 'Ciberseguridad720',

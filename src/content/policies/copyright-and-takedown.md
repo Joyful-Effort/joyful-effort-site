@@ -22,7 +22,7 @@ Copyright notices should be sent to our designated agent:
 
 - Name: Copyright Manager, Joyful Effort, LLC
 - Email: [legal@joyfuleffort.com](mailto:legal@joyfuleffort.com)
-- Postal address: Joyful Effort, 8401 Mayland Drive, Suite V, Richmond, VA 23294
+- Postal address: Joyful Effort, 8401 Mayland Drive, Suite S, Richmond, VA 23294
 
 This agent is registered in the US Copyright Office's DMCA Designated Agent Directory as of December 17, 2026. The registration must be renewed at least every three years, and updated whenever the contact details change.
 

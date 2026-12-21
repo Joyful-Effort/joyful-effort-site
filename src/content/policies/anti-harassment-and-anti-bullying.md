@@ -2,6 +2,7 @@
 title: Anti-Harassment and Anti-Bullying Policy
 description: What we mean by harassment and bullying, and how to raise a concern.
 created: Created November 2026
+version: "Version 1.0, 15 December 2026. Approval by Lauren Ross: 16 December 2026."
 nextReview: Next review November 2027
 ---
 
@@ -30,15 +31,15 @@ What matters is the effect on the person, not only what was intended. Clear and 
 
 ## Power and trust in our work
 
-Dharma communities are built on relationships of respect and trust: between teachers and students, between senior and newer members, and between us and the centers we serve. These relationships can make it harder to speak up. Someone's position as a teacher, in a sangha or at Joyful Effort never excuses harassment or bullying, and we will never discourage anyone from raising a concern out of deference to a person's role.
+Dharma communities are built on relationships of respect and trust: between teachers and students, between senior and newer members, and between Joyful Effort and the centers we serve. These relationships can make it harder to speak up. Someone's position as a teacher, in a sangha or at Joyful Effort never excuses harassment or bullying, and we will never discourage anyone from raising a concern out of deference to a person's role.
 
-This policy covers behavior within Joyful Effort's own work: our team, our partners and the people we deal with. Concerns about a center's own teachers, staff or community are for that center to handle under its own policies. We help people raise them there. Where anyone may be at risk, we follow our [Safeguarding Statement](/trust-center/policies/safeguarding-statement), which sets out how we pass concerns to the center's safeguarding contact.
+This policy covers behavior within Joyful Effort's own work: our team, our partners and the people we deal with. Concerns about a center's own teachers, staff or community are for that center to handle under its own policies. Where anyone may be at risk, we follow our [Safeguarding Statement](/trust-center/policies/safeguarding-statement), which sets out how we pass concerns to the center's safeguarding contact.
 
 ## Raising a concern
 
-In the first instance, raise any concern about a center, an event, a teaching, a teacher or a student directly with that Dharma center, under its own policies. The center leads the response, and we support it. If someone may be at risk, our [Safeguarding Statement](/trust-center/policies/safeguarding-statement) applies.
+In the first instance, raise any concern about a center, an event, a teaching, a teacher or a student directly with that Dharma center, under its own policies. The center leads the response. If someone may be at risk, our [Safeguarding Statement](/trust-center/policies/safeguarding-statement) applies.
 
-For concerns about Joyful Effort itself, email the Joyful Effort team lead, Lauren, at [team@joyfuleffort.com](mailto:team@joyfuleffort.com).
+For concerns about Joyful Effort itself, email the Joyful Effort team lead, Lauren.
 
 ## How we respond
 
@@ -48,11 +49,11 @@ For concerns within Joyful Effort's own work:
 - We look into it fairly and promptly, sometimes with an independent person such as an external HR adviser. Everyone involved can respond, and we keep the matter as confidential as we can.
 - Within 15 working days, we tell the person who raised the concern what we found and what we will do, or explain the delay. We keep a confidential record, in line with our [Data Retention and Deletion Policy](/trust-center/policies/data-retention-and-deletion).
 
-Where a concern involves someone outside Joyful Effort, such as a center's staff, that center leads the response under its own policies. We share what we know, agree next steps with them, and decide separately whether our own work with that person should continue.
+Where a concern involves someone outside Joyful Effort, such as a center's staff, that center leads the response under its own policies. We share what we know, agree on the next steps with them, and decide separately whether our own work with that person should continue.
 
 ## What happens after a breach
 
-Depending on what happened, the outcome may be a conversation and clear expectations, a written warning, a change to how or with whom someone works, or the end of a contract or volunteering role. If the behavior may be a crime, we support the person affected to report it to the police and cooperate with any investigation. Where people outside Joyful Effort behave unacceptably toward our team, we may pause or end our work with them.
+Depending on what happened, the outcome may be a conversation and clear expectations, a written warning, a change to how or with whom someone works, or the end of a contract or volunteering role. If the behavior may be a crime, we encourage the person affected to report it to the police and cooperate with any investigation. Where people outside Joyful Effort behave unacceptably toward our team, we may pause or end our work with them.
 
 ## No retaliation
 
